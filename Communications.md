@@ -35,7 +35,7 @@ Each region often has its own communication portals through mentors.  When you h
 
 ## Mid-West
 ### Mentors
-* [Lloyd Cledwyn](#)
+* [Lloyd Cledwyn](https://plus.google.com/+LloydCledwyn)
 * [Dan Baran]()
 * [Uki D. Lucas]()
 
