@@ -27,8 +27,8 @@ Each region often has its own communication portals through mentors.  When you h
 
 ## Mountain
 ### Mentors
-* [Chris Hutt](#)
-* [Dustin Brand](#)
+* [Chris Hutt](https://plus.google.com/u/0/+ChristopherHutt)
+* [Dustin Brand](https://plus.google.com/u/0/+DustinBrand)
 
 ### Communication Points
 * [Placeholder](#)
@@ -36,8 +36,8 @@ Each region often has its own communication portals through mentors.  When you h
 ## Mid-West
 ### Mentors
 * [Lloyd Cledwyn](https://plus.google.com/+LloydCledwyn)
-* [Dan Baran]()
-* [Uki D. Lucas]()
+* [Dan Baran](https://plus.google.com/u/0/+DanBaran)
+* [Uki D. Lucas](https://plus.google.com/u/0/+UkiDLucas)
 
 ### Communication Points
 * [Placeholder](#)
@@ -51,7 +51,7 @@ Each region often has its own communication portals through mentors.  When you h
 
 ## North-East
 ### Mentors
-* [Chida Sadayappan](#)
+* [Chida Sadayappan](https://plus.google.com/u/0/+ChidaSadayappan)
 
 ### Communication Points
 * [Placeholder](#)
