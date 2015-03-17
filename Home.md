@@ -4,7 +4,7 @@ This wiki is designed to be a clearinghouse of information and resources for Goo
 
 ## How do I edit these pages?
 
-Currently, this wiki is only edited to collaborators in the GDGNorthAmerica Github organization. Are you a GDG organizer who would like to contribute? Fill out the following Google Form:
+Currently, this wiki can only be edited by collaborators in the GDGNorthAmerica Github organization. Are you a GDG organizer who would like to contribute? Fill out the following Google Form:
 
 https://docs.google.com/forms/d/1_Y53hZ2BxNhu6s89DRcVFs3gCmbWb8umgU6WpWPssnE/viewform?usp=send_form
 
