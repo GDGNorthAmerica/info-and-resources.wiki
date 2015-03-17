@@ -1,0 +1,40 @@
+## Resource for GDGs
+A collection of resources in various locations.
+
+## This Github Organization
+Have a codelab you've run that you'd like to share? Fork it into this organization so people can easily find it!
+
+## Google Drive
+Collections of slide decks, guides, and various information.
+
+* GDG Resources [Google Developer Groups] - https://drive.google.com/folderview?id=0B55wxScz_BJtWW9aUnk2LUlNdEk
+* GDG Mentor Resources Repo - https://drive.google.com/folderview?id=0B5sEb0WnKdcrM294LVpNdmZIVlU
+
+## GDG Wisdom
+From the readme:
+> Site pulling together GDG organizers’ knowledge about how to run and manager our community, activities and community partnerships. It’s not intended as a repository of technical content or Google product information, with the exception of tips and ideas for technical areas to cover by our activities.
+
+https://sites.google.com/site/gdgwisdom/
+
+## GDG Garage
+From the site:
+
+> GDG Garage is an hands-on, hyperlocal & regular meeting of developers.
+>
+> Hands-on means that there is no speaker. People come and work together in small groups — on whatever they feel like. Hyperlocal means it’s a neighborhood thing. If you need to travel to a GDG Garage for more than 15 minutes, you are doing it wrong, and you should create your own. Regular means it happens bi-weekly or more often.
+
+http://gdg-garage.github.io/
+
+## Useful Tips and Articles
+
+### Articles
+* [How to Capture High Quality Audio in a Google Hangout Presentation](https://docs.google.com/document/d/10L7X8nHghXQ0Kri-aD1GqwbtozjDpNw8GS2BqY7b0Q4/edit?pli=1). Written by Clive Boulton and Mike Koss from GDG Seattle
+
+### Speakers
+* Find Google Developer Experts (GDEs) near you: https://developers.google.com/experts/
+
+### Templates
+* Sample GDG meeting announcement slidedeck - https://docs.google.com/presentation/d/1IEgqK4gkzGOHKQkMk7W00J4GAVcQpcMGBjPWCImzf3c/edit?usp=sharing
+
+### Press Release Samples
+* Sample Press Release via GDG Oakdale - https://docs.google.com/document/d/1WV2UwFVmPQ1_YRSSDY72RU8E0z84kzx-FAlzTsCydeQ
