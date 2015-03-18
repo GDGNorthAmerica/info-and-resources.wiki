@@ -37,7 +37,6 @@ Each region often has its own communication portals through mentors.  When you h
 ### Mentors
 * [Lloyd Cledwyn](https://plus.google.com/+LloydCledwyn)
 * [Dan Baran](https://plus.google.com/u/0/+DanBaran)
-* [Uki D. Lucas](https://plus.google.com/u/0/+UkiDLucas)
 
 ### Communication Points
 * [Placeholder](#)
