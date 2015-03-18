@@ -1,1 +1,1 @@
-* [GDG NA G+](https://plus.google.com/u/0/communities/104494343188067784886)
+**[GDG NA G+ Community](https://plus.google.com/u/0/communities/104494343188067784886)**
