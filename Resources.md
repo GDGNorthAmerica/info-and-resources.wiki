@@ -38,3 +38,6 @@ http://gdg-garage.github.io/
 
 ### Press Release Samples
 * Sample Press Release via GDG Oakdale - https://docs.google.com/document/d/1WV2UwFVmPQ1_YRSSDY72RU8E0z84kzx-FAlzTsCydeQ
+
+## GDG Credit Card
+Signing up for Account Manager to check your balance: https://docs.google.com/document/d/1ZkCB3zu4BrrZJ-djQaNu1QFqD-gWCZyUElvNXQDzqAo/edit?usp=sharing
