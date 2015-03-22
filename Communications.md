@@ -12,6 +12,11 @@ Not a member? Follow these steps:
 3. We will send you an invitation via Google+ within 48 hours. Go to https://plus.google.com and check your notifications, by clicking on the red circle with a number in it. Accept the invitation to the community.
 4. To make sure you get notified about new posts, go to the community (https://plus.google.com/communities/104494343188067784886) and check that the notification bell is red and accompanied by the text "Notifications on". If it says "Notifications off", click it once to turn them on.
 
+## Speaking with other organizers
+
+* GDG NA Google+ Hangout: Ask your mentor in your region to be added.
+* GDG NA Slack: Fill out form to be added - http://goo.gl/KW62YS
+
 ## Regions
 
 Each region often has its own communication portals through mentors.  When you have questions, you should be reaching out to the mentors in the region first.
