@@ -44,4 +44,5 @@ Signing up for Account Manager to check your balance: https://docs.google.com/do
 
 ## Expense Reporting
  - Here is a fantastic template version of the GDG Hudson Valley expense form: https://docs.google.com/forms/d/1DJL6fMRz3orHSjrGYTr716azlc2x0KxIMedC6j3DxwQ/edit _Thanks Nitya!_
+ **To use it please make a copy to your Drive**
  - GDG Twin Cities uses this spreadsheet for reporting their expenses: http://goo.gl/v7Q1UT
