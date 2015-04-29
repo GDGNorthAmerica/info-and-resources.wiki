@@ -41,3 +41,6 @@ http://gdg-garage.github.io/
 
 ## GDG Credit Card
 Signing up for Account Manager to check your balance: https://docs.google.com/document/d/1ZkCB3zu4BrrZJ-djQaNu1QFqD-gWCZyUElvNXQDzqAo/edit?usp=sharing
+
+Expense Reporting: Here is a fantastic example from GDG Hudson Valley: http://bit.ly/gdghv-expenses
+Cheers to Nitya Narasimhan for creating it.
