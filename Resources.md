@@ -43,6 +43,5 @@ http://gdg-garage.github.io/
 Signing up for Account Manager to check your balance: https://docs.google.com/document/d/1ZkCB3zu4BrrZJ-djQaNu1QFqD-gWCZyUElvNXQDzqAo/edit?usp=sharing
 
 ## Expense Reporting
- - Here is a fantastic example from GDG Hudson Valley: https://docs.google.com/forms/d/1DJL6fMRz3orHSjrGYTr716azlc2x0KxIMedC6j3DxwQ/edit _Thanks Nitya!_
+ - Here is a fantastic template version of the GDG Hudson Valley expense form: https://docs.google.com/forms/d/1DJL6fMRz3orHSjrGYTr716azlc2x0KxIMedC6j3DxwQ/edit _Thanks Nitya!_
  - GDG Twin Cities uses this spreadsheet for reporting their expenses: http://goo.gl/v7Q1UT
-
