@@ -48,10 +48,11 @@ Each region often has its own communication portals through mentors.  When you h
 
 ## Southern
 ### Mentors
-* [Placeholder](#)
+* [Michael Prentice](https://plus.google.com/+MichaelPrentice)
+* [Bill Mote](https://plus.google.com/+BillMote)
 
 ### Communication Points
-* [Placeholder](#)
+* [GDG NA South Region G+ Community](https://plus.google.com/u/0/communities/103347238473577736100)
 
 ## North-East
 ### Mentors
