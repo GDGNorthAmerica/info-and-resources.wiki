@@ -56,7 +56,7 @@ Each region often has its own communication portals through mentors.  When you h
 
 ## North-East
 ### Mentors
-* [Chida Sadayappan](https://plus.google.com/u/0/+ChidaSadayappan)
+* [Chida Sadayappan](https://plus.google.com/+ChidaSadayappan)
 * [Nitya Narasimhan](https://plus.google.com/+NityaNarasimhan)
 * [Dan Scott](https://plus.google.com/+DanScottCAN) _mostly for Canada_
 
