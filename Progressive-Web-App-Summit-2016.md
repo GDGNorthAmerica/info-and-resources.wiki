@@ -11,18 +11,12 @@ Google and the Chrome team will be hosting the Progressive Web App Dev Summit 20
 ## Agenda
 
 A great viewing party agenda includes:
+
 1. Showing a part of or entire video of the keynote (required for sponsorship)
 2. Codelabs: self-paced tutorials for developers to get their hands on building progressive web apps (required for sponsorship)
 3. Showing video of some sessions (optional)
 4. Demos and/or speakers (optional)
 5. Hackathons: events in which devs collaborate on a software project like creating an app, website or game (optional)
-
-A great viewing party agenda includes:
-1) Showing a part of or entire video of the keynote (required for sponsorship)
-2) Codelabs: self-paced tutorials for developers to get their hands on building progressive web apps (required for sponsorship)
-3) Showing video of some sessions (optional)
-4) Demos and/or speakers (optional)
-5) Hackathons: events in which devs collaborate on a software project like creating an app, website or game (optional)
 
 You can find the organizer guide here.
 https://drive.google.com/file/d/0B2r8rnIrBXmzaE44YnFZWFIyOXc/view
