@@ -8,6 +8,17 @@ Google and the Chrome team will be hosting the Progressive Web App Dev Summit 20
 
 > Event Link : https://events.withgoogle.com/progressive-web-app-dev-summit/
 
+## Pre- Event
+* You can find the organizer guide here. 
+https://drive.google.com/file/d/0B2r8rnIrBXmzaE44YnFZWFIyOXc/view
+
+* Please register your event using use the tag in DevSite "**Progressive Web Apps**"
+
+## During Event
+* You can find all of the recorded sessions on YouTube a few hours after the event at https://goo.gl/ylVOzy
+
+* Share your photos using **#PWADevSummit** on social media! 
+
 ## Agenda
 
 A great viewing party agenda includes:
@@ -18,10 +29,15 @@ A great viewing party agenda includes:
 4. Demos and/or speakers (optional)
 5. Hackathons: events in which devs collaborate on a software project like creating an app, website or game (optional)
 
-You can find the organizer guide here.
-https://drive.google.com/file/d/0B2r8rnIrBXmzaE44YnFZWFIyOXc/view
+## Post - Event
 
-You can find all of the recorded sessions on YouTube a few hours after the event at https://goo.gl/ylVOzy
+* Please fill the survey as well after your event. 
+https://docs.google.com/forms/d/1vqR5NcmH8MxEEk1ZsnWIH7WpI6tYVx3-9UmHN_5yHBY/viewform
+
+* Please submit your report here. 
+https://docs.google.com/forms/d/1thzhQnZMFy724FB_VyPB8Vv1N6-9B0Wb3bm1zk_2wIg/viewform
+
+
 
 ## FAQ
 
