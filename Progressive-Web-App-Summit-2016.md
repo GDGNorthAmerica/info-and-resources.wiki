@@ -14,6 +14,8 @@ https://drive.google.com/file/d/0B2r8rnIrBXmzaE44YnFZWFIyOXc/view
 
 * Please register your event using use the tag in DevSite "**Progressive Web Apps**"
 
+* Please check the map if you event appears. [http://progressivewebapps.gdgroups.org/](http://progressivewebapps.gdgroups.org/)
+
 ## During Event
 * You can find all of the recorded sessions on YouTube a few hours after the event at https://goo.gl/ylVOzy
 
