@@ -8,7 +8,7 @@ Google and the Chrome team will be hosting the Progressive Web App Dev Summit 20
 
 > Event Link : https://events.withgoogle.com/progressive-web-app-dev-summit/
 
-## Pre- Event
+## Pre - Event
 * You can find the organizer guide here. 
 https://drive.google.com/file/d/0B2r8rnIrBXmzaE44YnFZWFIyOXc/view
 
