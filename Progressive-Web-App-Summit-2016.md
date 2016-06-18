@@ -33,7 +33,7 @@ A great viewing party agenda includes:
 
 ## Post - Event
 
-* Please fill the survey as well after your event. 
+* Please fill the survey after your event. 
 https://docs.google.com/forms/d/1vqR5NcmH8MxEEk1ZsnWIH7WpI6tYVx3-9UmHN_5yHBY/viewform
 
 * Please submit your report here. 
