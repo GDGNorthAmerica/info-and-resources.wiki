@@ -15,7 +15,7 @@ To be consider a DevFest your event should be at least **5 hours**
 ## Code labs
 👍 **Firebase :** [https://codelabs.developers.google.com/?cat=Firebase](https://codelabs.developers.google.com/?cat=Firebase)
 👍 **Web :** [https://codelabs.developers.google.com/?cat=Web](https://codelabs.developers.google.com/?cat=Web)
-👍 **I/O Codelabs : ** [https://codelabs.developers.google.com/io2016](https://codelabs.developers.google.com/io2016)
+👍 **I/O Codelabs :** [https://codelabs.developers.google.com/io2016](https://codelabs.developers.google.com/io2016)
 
 You can find all other code labs at [https://codelabs.developers.google.com]
 
