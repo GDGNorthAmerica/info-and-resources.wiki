@@ -1,6 +1,6 @@
-The most fun times of the year is around the corner. We collected all the information shared and resources about DevFest 2016 in this page. _If you think there is a missing info, please ping nyener@google.com to add to the page. _
+The most fun times of the year is around the corner. We collected all the information shared and resources about DevFest 2016 in this page. If you think there is a missing info, please ping nyener@google.com to add to the page.
 
-## Info 
+## DevFest 2016 Info 
 
 ### Date
 September 1st to November 30st
@@ -40,6 +40,9 @@ Aim 20% women attendees and 20% women speakers on the stage. You can collaborate
 _coming soon_
 
 ### Tagging the Event
+While registering your event on DevSite, use "DevFest" tag.
+If you will use gContent, please add "gContent" tag, too.
+You can add other product tags into your event if you include any. Find the tagging chart [here](https://docs.google.com/spreadsheets/d/1jdPVgUEAjweIIKfpg394rqmXbIkXywyh-To3vvpBSxQ/edit#gid=0). 
 
 ### Sponsorship
 We will sponsor your events $15/attendee.
@@ -53,12 +56,22 @@ We might find Googler speakers or GDEs in your area. Please let us know which te
 We would like to hear about your events. You will find the report link here soon. 
 
 ### Participant Survey
+You will receive an email about this. You will find the link here. 
 
 ### Organizer Survey
+You will receive an email about this. You will find the link here. 
 
 ### Submit Expense
 
 ## Before Event
 1. Register your event on [DevSite](https://developers.google.com/events/). 
 2. Fill out the sponsorship request form. _You will find it here soon._ 
-3. Tag your event 
+3. Tag your event per the instructions under "Tagging Your Event".
+
+## After Event
+1. Add the number of attendees and women percentage into your event page on DevSite. 
+2. Fill the report. 
+3. Fill the organizer survey.
+4. Share the participant survey with your attendees and encourage them to fill it. We would love to hear about the events also from them.
+5. Submit your expenses per the instructions. 
+
