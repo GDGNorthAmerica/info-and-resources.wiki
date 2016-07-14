@@ -62,6 +62,7 @@ You will receive an email about this. You will find the link here.
 You will receive an email about this. You will find the link here. 
 
 ### Submit Expense
+Submit your expenses through [this form](https://docs.google.com/forms/d/1cR81fkwcRH2WOFEB3akPSaJyz55WVT6n3QDILbqM5-8/viewform).
 
 ## Before Event
 1. Register your event on [DevSite](https://developers.google.com/events/). 
