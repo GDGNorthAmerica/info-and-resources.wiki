@@ -26,6 +26,8 @@ You can find all other code labs at [https://codelabs.developers.google.com]
 ### g-Content
 You can also use the [gContent](https://drive.google.com/folderview?id=0B55wxScz_BJtfjJGekY1dE1CcXNsWGpYZlN0Y2k3QnpIV2UwZHg0RE10ck8zbzZFdE1PM1U&usp=sharing) for your code labs. 
 
+### Cloud Content Bundles 
+coming soon...
 
 ### Diversity 
 We always encourage diversity into all areas of expertise, especially in our communities. In a global level you should consider have more women as attendees, speakers and also organizers in your events. But we know there’s a lot of regional minorities who you should consider to empower/engage at your event too. 
