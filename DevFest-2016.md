@@ -27,7 +27,7 @@ You can find all other code labs at [https://codelabs.developers.google.com]
 You can also use the [gContent](https://drive.google.com/folderview?id=0B55wxScz_BJtfjJGekY1dE1CcXNsWGpYZlN0Y2k3QnpIV2UwZHg0RE10ck8zbzZFdE1PM1U&usp=sharing) for your code labs. 
 
 ### Cloud Content Bundles 
-coming soon...
+_coming soon..._
 
 ### Diversity 
 We always encourage diversity into all areas of expertise, especially in our communities. In a global level you should consider have more women as attendees, speakers and also organizers in your events. But we know there’s a lot of regional minorities who you should consider to empower/engage at your event too. 
@@ -47,7 +47,7 @@ If you will use gContent, please add "gContent" tag, too.
 You can add other product tags into your event if you include any. Find the tagging chart [here](https://docs.google.com/spreadsheets/d/1jdPVgUEAjweIIKfpg394rqmXbIkXywyh-To3vvpBSxQ/edit#gid=0). 
 
 ### Sponsorship
-We will sponsor your events $15/attendee.
+You will hear about the sponsorship amount this week. 
 You need to fill the sponsorship request form. 
 You will get an approval email once your sponsorship request has been approved. 
 
