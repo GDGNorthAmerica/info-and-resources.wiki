@@ -38,6 +38,11 @@ Aim 20% women attendees and 20% women speakers on the stage. You can collaborate
 ### Branding
 [DevFest Logo](https://drive.google.com/corp/drive/u/0/folders/0B7eNn0CRewQ8TXZNd3JZY1ZHcWc)
 
+### Social Media
+**Hashtags** - use #DevFest16 without permutations. If you'd like to reference a community or a product, use additional hashtags (ex: #DevFest16 hosted by #GDGBangalore. Loads of #Firebase content. Register here:...)
+
+Key product hashtags to include in relevant posts / for relevant events: #Firebase, #AndroidNougat, #PWARoadShow, #PhysicalWeb
+
 ### Organizer Guide
 _coming soon_
 
