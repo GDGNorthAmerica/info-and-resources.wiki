@@ -39,9 +39,6 @@ http://gdg-garage.github.io/
 ### Press Release Samples
 * Sample Press Release via GDG Oakdale - https://docs.google.com/document/d/1WV2UwFVmPQ1_YRSSDY72RU8E0z84kzx-FAlzTsCydeQ
 
-## GDG Credit Card
-Signing up for Account Manager to check your balance: https://docs.google.com/document/d/1ZkCB3zu4BrrZJ-djQaNu1QFqD-gWCZyUElvNXQDzqAo/edit?usp=sharing
-
 ## Expense Reporting
  - Here is a fantastic template version of the GDG Hudson Valley expense form: https://docs.google.com/forms/d/1DJL6fMRz3orHSjrGYTr716azlc2x0KxIMedC6j3DxwQ/edit _Thanks Nitya!_
  **To use it please make a copy to your Drive**
