@@ -14,7 +14,7 @@ Collections of slide decks, guides, and various information.
 From the readme:
 > Site pulling together GDG organizers’ knowledge about how to run and manager our community, activities and community partnerships. It’s not intended as a repository of technical content or Google product information, with the exception of tips and ideas for technical areas to cover by our activities.
 
-https://sites.google.com/site/gdgwisdom/
+http://wisdom.gdgroups.org
 
 ## GDG Garage
 From the site:
