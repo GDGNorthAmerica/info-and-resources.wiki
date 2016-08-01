@@ -46,7 +46,7 @@ Aim 20% women attendees and 20% women speakers on the stage. You can collaborate
 Key product hashtags to include in relevant posts / for relevant events: #Firebase, #AndroidNougat, #PWARoadShow, #PhysicalWeb
 
 ### Organizer Guide
-_coming soon_
+You can find the Organizer guide [here](https://drive.google.com/file/d/0B55wxScz_BJtSVZWbGZFTTZqaWs/view). 
 
 ### Tagging the Event
 While registering your event on DevSite, use "DevFest" tag.
