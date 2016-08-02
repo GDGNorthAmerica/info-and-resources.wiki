@@ -75,7 +75,7 @@ Submit your expenses through [this form](https://docs.google.com/forms/d/1cR81fk
 
 ## Before Event
 1. Register your event on [DevSite](https://developers.google.com/events/). 
-2. Fill out the sponsorship request form. _You will find it here soon._ 
+2. Fill out [the sponsorship request form](https://docs.google.com/forms/d/e/1FAIpQLSe10NPy6x4TdgMdIertcj3vQNlmzmqhe6OLv7AGoUpRkTpuLA/viewform). 
 3. Tag your event per the instructions under "Tagging Your Event".
 
 ## After Event
