@@ -10,7 +10,7 @@ The live stream will be featured on the [Chrome DevSummit site](https://develope
 If you’re streaming the content afterwards you can get it from the [Chrome Developers Channel](https://www.youtube.com/watch?v=oujlrIZkyYY)
 
 ## Register Your Event
-Register your event on [developers.google.com.](developers.google.com.) There will be a tick for "Chrome Dev Summit streaming party" which you can use.
+Register your event on [developers.google.com.](developers.google.com.) using "Chrome Dev Summit " tag.
 
 ## Budget
 We don't have budget to support you centrally from chrome this time, though we're lobbying for budget for 2017.
