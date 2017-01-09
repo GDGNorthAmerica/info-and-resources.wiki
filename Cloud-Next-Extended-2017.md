@@ -28,7 +28,7 @@ Please find the codelab guide [here](https://docs.google.com/presentation/d/1Eom
 
 * [Register your event with Google using this form](https://docs.google.com/presentation/d/1EomiojUV2DBU7J-V1_Wc0zozZd_anA-MSy4V31U9hSI/edit#slide=id.g6c99c563a_077). 
 
-* Register your event at [developers.google.com](developers.google.com/events) using GCP tag. 
+* Register your event at [developers.google.com](developers.google.com/events) using "Cloud Next" tag. 
 
 ### During the event
 
