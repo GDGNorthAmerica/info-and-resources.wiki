@@ -16,6 +16,8 @@ Please check [this slide](https://docs.google.com/presentation/d/1EomiojUV2DBU7J
 
 Please find the codelab guide [here](https://docs.google.com/presentation/d/1EomiojUV2DBU7J-V1_Wc0zozZd_anA-MSy4V31U9hSI/edit#slide=id.g120514fe15_163_0). 
 
+**Codelab OR Keynote Viewing Party is required for sponsorship. **
+
 ## SWAG
 [Swag guideline](https://docs.google.com/presentation/d/1EomiojUV2DBU7J-V1_Wc0zozZd_anA-MSy4V31U9hSI/edit#slide=id.g1b518909c4_0_260)
 
