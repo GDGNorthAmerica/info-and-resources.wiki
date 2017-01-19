@@ -8,7 +8,7 @@ As per Martin's email after the 2015 North American Community Summit:
 Not a member? Follow these steps:
 
 1. Go to https://plus.google.com/communities/104494343188067784886. Sign in if asked. If you see any posts you are a member and can proceed to step 4.
-2. If you see the message "Sorry, you need an invitation to join this private community", email Martin and Elizabeth and ask for an invitation.
+2. If you see the message "Sorry, you need an invitation to join this private community", email Martin and Nilay and ask for an invitation.
 3. We will send you an invitation via Google+ within 48 hours. Go to https://plus.google.com and check your notifications, by clicking on the red circle with a number in it. Accept the invitation to the community.
 4. To make sure you get notified about new posts, go to the community (https://plus.google.com/communities/104494343188067784886) and check that the notification bell is red and accompanied by the text "Notifications on". If it says "Notifications off", click it once to turn them on.
 
