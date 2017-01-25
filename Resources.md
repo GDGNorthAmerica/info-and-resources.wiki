@@ -1,6 +1,8 @@
 ## Resource for GDGs
 A collection of resources in various locations.
 
+* [Launching your GDG : official requirements](https://support.google.com/developergroups/topic/2951700?hl=en&ref_topic=2847283) - includes technical requirements such as linking to the organizers' numeric G+ IDs from the chapter's G+ page to enable the ability to create events
+
 ## This Github Organization
 Have a codelab you've run that you'd like to share? Fork it into this organization so people can easily find it!
 
