@@ -1,3 +1,3 @@
 ## Upcoming Initiatives
 
-1. [PWA Summit 2016](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Progressive-Web-App-Summit-2016)
+1. [Cloud Next Extended 2017](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Next-Extended-2017)
