@@ -14,5 +14,8 @@ Tip: Enter the event address first, then the button will be active.
 Please register your event also at [https://developers.google.com/events/](https://developers.google.com/events/) using "IO Extended" tag. 
 
 **Sponsorship Request Form**
+Please submit [this form](https://docs.google.com/forms/d/e/1FAIpQLScC9-eCccv1dyURhNxWMw_hOO5Aop6UdZimg6PpBmRh82BvFA/viewform) to request sponsorship for your event
 
+** DEADLINE FOR SPONSORSHIP REQUEST ** 
+April 15
 
