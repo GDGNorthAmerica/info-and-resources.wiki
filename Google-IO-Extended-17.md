@@ -23,3 +23,5 @@ Please submit [this form](https://docs.google.com/forms/d/e/1FAIpQLScC9-eCccv1dy
 
 ## April 15
 
+**Social Media**
+Use #io17extended hashtag to announce/share your event on social media. 
