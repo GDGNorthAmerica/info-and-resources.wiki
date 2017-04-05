@@ -6,7 +6,7 @@ Or if you are attending Google I/O, it is your chance to run an I/O Extended eve
 
 **What do you need to set up an I/O Extended Event?**
 
-Please have a look at the **[organizer guide]**(https://docs.google.com/presentation/d/1kGcCjdaigfoo5CMJ-gcBnf4_zdPfCBSk_iabtMZPN6s/pub?start=false&loop=false&delayms=3000&slide=id.g62811f3b0_18). Define a date, book your venue. 
+Please have a look at the **[organizer guide](https://docs.google.com/presentation/d/1kGcCjdaigfoo5CMJ-gcBnf4_zdPfCBSk_iabtMZPN6s/pub?start=false&loop=false&delayms=3000&slide=id.g62811f3b0_18))**. Define a date, book your venue. 
 
 **Registration**
 
@@ -19,7 +19,7 @@ Please register your event also at [https://developers.google.com/events/](https
 
 Please submit [this form](https://docs.google.com/forms/d/e/1FAIpQLScC9-eCccv1dyURhNxWMw_hOO5Aop6UdZimg6PpBmRh82BvFA/viewform) to request sponsorship for your event
 
-** DEADLINE FOR SPONSORSHIP REQUEST ** 
+## **DEADLINE FOR SPONSORSHIP REQUEST** 
 
-April 15
+## April 15
 
