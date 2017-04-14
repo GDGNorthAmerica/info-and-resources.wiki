@@ -21,7 +21,7 @@ Please submit [this form](https://docs.google.com/forms/d/e/1FAIpQLScC9-eCccv1dy
 
 ## **DEADLINE FOR SPONSORSHIP REQUEST** 
 
-## April 15
+## April 20
 
 ## Social Media
 Use #io17extended hashtag to announce/share your event on social media. 
