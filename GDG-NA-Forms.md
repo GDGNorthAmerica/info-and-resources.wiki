@@ -6,4 +6,4 @@
 
 2) [Groupy Awards at NA Summit](https://docs.google.com/forms/d/e/1FAIpQLSdBkTo3IkOSEYswLAfngjTtK8yyYJNA2mdoe3g5pc6wqXib2Q/viewform) - Nominate GDGs for Biggest Success. Biggest Failure and Best Sponsor Outreach Groupy Awards
 
-3) Tensorflow Meetup Campaign - Run a Tensorflow meetup until June. See [campaign page](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Tensorflow-Meetup-Campaign-2017) for details. 
+3) [Tensorflow Meetup Campaign](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Tensorflow-Meetup-Campaign-2017) - Run a Tensorflow meetup until June. Details on the page.  
