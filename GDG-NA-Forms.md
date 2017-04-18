@@ -6,5 +6,5 @@ What's live?
 
 2) [Groupy Awards - NA Summit 17](https://docs.google.com/forms/d/e/1FAIpQLSdBkTo3IkOSEYswLAfngjTtK8yyYJNA2mdoe3g5pc6wqXib2Q/viewform)
 
-3) Tensorflow Meetup - Details and sponsorship request form [here](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Tensorflow-Meetup-Campaign-2017)
+3) [ Tensorflow Meetup Campaign](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Tensorflow-Meetup-Campaign-2017) - 
 
