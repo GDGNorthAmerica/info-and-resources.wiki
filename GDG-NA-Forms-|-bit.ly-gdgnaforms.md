@@ -1,4 +1,3 @@
-# bit.ly/gdgnaforms
 
 What's live?
 
