@@ -1,4 +1,4 @@
-Host your TensorFlow meetup until June, we will be able to sponsor your meetup up to $15.
+Host your TensorFlow meetup until June, we will be able to sponsor your meetup up to $15/attendee.
 
 ## Sponsorship Request Form
 
