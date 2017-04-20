@@ -15,4 +15,3 @@
 
 
 
-### Join our NA GDG Organizers April Hangout - [RSVP](https://plus.google.com/u/0/events/cnjrg6gckh8cddgpbrcun9fpois) 
