@@ -13,5 +13,5 @@
 ## Global Summit
 [C4P for Community Sessions](http://call4paperz.com/events/gdg-global-summit-community-sessions)
 
-
+yess!
 
