@@ -1,4 +1,4 @@
-Host your TensorFlow meetup until June, we will be able to sponsor your meetup up to $15/attendee.
+Host your TensorFlow meetup before the end June, and we will be able to sponsor your meetup up to $15/attendee.
 
 ## Sponsorship Request Form
 
@@ -6,7 +6,7 @@ Submit [this form](https://docs.google.com/forms/d/e/1FAIpQLScInGiJnrZXdMF0bBfcB
 
 ## Reuqirement for the sponsorship 
 
-Run your meetup until June 2017
+Run your meetup before the end of June 2017
 
 ## At the Event
 
@@ -19,4 +19,3 @@ Announce the new Google Experts category and refer anyone who wants to be a Goog
 More details about Machine Learning Google Experts
 [https://developers.google.com/experts/all/technology/machine-learning](https://developers.google.com/experts/all/technology/machine-learning)
 [https://developers.google.com/experts/about](https://developers.google.com/experts/about)
-
