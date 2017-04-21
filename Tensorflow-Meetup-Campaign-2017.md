@@ -14,7 +14,7 @@ We would like to hear about Machine Learning and Tensor Flow usecases from your 
 
 ## Machine Learning GDE Candidates
 
-Announce the new Google Experts category and refer anyone who wants to be a Google Experts on Machine Learning to nyener@google.com
+Announce the new Google Experts category and refer anyone who wants to be a Google Expert on Machine Learning to nyener@google.com
 
 More details about Machine Learning Google Experts
 [https://developers.google.com/experts/all/technology/machine-learning](https://developers.google.com/experts/all/technology/machine-learning)
