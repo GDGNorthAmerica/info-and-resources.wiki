@@ -4,7 +4,7 @@ Host your TensorFlow meetup before the end June, and we will be able to sponsor 
 
 Submit [this form](https://docs.google.com/forms/d/e/1FAIpQLScInGiJnrZXdMF0bBfcBUs_5abxoZ34BxZGoUx3dy1iutLGmg/viewform) to request sponsorship for your meetup. We will be able to sponsor it up to $15/attendee. If you require more sponsorship, please contact nyener@google.com
 
-## Reuqirement for the sponsorship 
+## Requirement for the sponsorship 
 
 Run your meetup before the end of June 2017
 
