@@ -10,7 +10,7 @@ Run your meetup before the end of June 2017
 
 ## At the Event
 
-We would like to hear about Machine Learning and Tensor Flow usecases from your community. Please share this form with the attendees. https://bit.ly/tf-usecases
+We would like to hear about Machine Learning and Tensor Flow usecases from your community. Please share this form with the attendees. [bit.ly/tf-usecases](https://bit.ly/tf-usecases)
 
 ## Machine Learning GDE Candidates
 
