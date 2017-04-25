@@ -10,8 +10,8 @@
 ## NA Summit 
 [Groupy Awards at NA Summit](https://docs.google.com/forms/d/e/1FAIpQLSdBkTo3IkOSEYswLAfngjTtK8yyYJNA2mdoe3g5pc6wqXib2Q/viewform) - Nominate GDGs for Biggest Success. Biggest Failure and Best Sponsor Outreach Groupy Awards
 
+[Hotel Roommate and Catering Form](https://docs.google.com/forms/d/e/1FAIpQLSfGVxRaictCve4an4Uq18zaN0PyNVtbQ5XgfAs1exTVcF6qUA/viewform)
 
-
-`## Global Summit`
-`[C4P for Communi`ty Sessions](http://call4paperz.com/events/gdg-global-summit-community-sessions)
+## Global Summit
+[C4P for Community Sessions](http://call4paperz.com/events/gdg-global-summit-community-sessions)
 
