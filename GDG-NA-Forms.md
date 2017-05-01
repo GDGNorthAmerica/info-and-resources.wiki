@@ -12,8 +12,8 @@
 
 [Hotel Roommate and Catering Form](https://docs.google.com/forms/d/e/1FAIpQLSfGVxRaictCve4an4Uq18zaN0PyNVtbQ5XgfAs1exTVcF6qUA/viewform)
 
-## Global Summit
-[C4P for Community Sessions](http://call4paperz.com/events/gdg-global-summit-community-sessions)
+## GDG Mentor Nomination Form
+Nominate yourself or another GDG organizer to become a mentor  - [form](https://docs.google.com/forms/d/e/1FAIpQLSc11_Qoarqd6yYisChJzkznE7vtoJHs9Rwqiw5RTCHGX9MGZw/viewform) 
 
 
 ## Expense Reimbursement Form
