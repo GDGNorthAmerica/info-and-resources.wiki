@@ -4,6 +4,9 @@ We have a new region - Canada, and a new mentorship for Women Techmakers Lead.
 - Vote for 2 GDG mentors **in your region** and 1 WTM Mentor. 
 - If you don't know which region you are in, please go to the end and check the mapping. 
 
+##Deadline for Voting
+Voting will be closed on 6/9, Friday.
+
 ## Voting
 
 ### If you are in North East region 
@@ -22,7 +25,6 @@ _Please note that, if you are in Canada, you won't vote for North east region. G
 ### If you are in Southern region 
  * **Please vote for Women Techmakers mentor at** : [bit.ly/mentor2017-wtm](bit.ly/mentor2017-wtm)
  * Current mentors shared that you decided mentors for Southern region at the NA Summit. Please welcome and congratulate **Stacy Devino** and **Tim Hill** as the GDG new mentors and **Juan Marti** as an assistant mentor of Southern region. 
-Contact Stacy Devino here. 
 Contact Tim Hill [here]( https://plus.google.com/+TimHillAbides). 
 
 ### If you are in Mountain region 
