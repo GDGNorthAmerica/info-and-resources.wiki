@@ -1,8 +1,7 @@
 Please find information about 2017 GDG Mentor Elections in North America in this page. Please contact nyener@google.com or momander@google.com for any questions. 
 
 We have a new region - Canada, and a new mentorship for Women Techmakers Lead. 
-- You will only vote for your regional mentor and WTM Mentor. 
-- Vote for 2 GDG mentors for the regions and 1 WTM Mentor. 
+- Vote for 2 GDG mentors **in your region** and 1 WTM Mentor. 
 
 ## Voting
 
