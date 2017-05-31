@@ -52,5 +52,5 @@ West Virginia, North Carolina, South Carolina, Georgia, Florida, Tennessee, Miss
 ## States in Pacific Region
 Washington, Oregon, California
 
-## States in Canada Region
+## Provinces in Canada Region
 British Columbia, Alberta, Saskatchewan, Ontario, Quebec, NewFoundland and Labrador
