@@ -4,7 +4,7 @@ We have a new region - Canada, and a new mentorship for Women Techmakers Lead.
 - Vote for 2 GDG mentors **in your region** and 1 WTM Mentor. 
 - If you don't know which region you are in, please go to the end and check the mapping. 
 
-##Deadline for Voting
+## Deadline for Voting
 Voting will be closed on 6/9, Friday.
 
 ## Voting
