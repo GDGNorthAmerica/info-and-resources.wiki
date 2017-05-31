@@ -53,4 +53,4 @@ West Virginia, North Carolina, South Carolina, Georgia, Florida, Tennessee, Miss
 Washington, Oregon, California
 
 ## Provinces in Canada Region
-British Columbia, Alberta, Saskatchewan, Ontario, Quebec, NewFoundland and Labrador
+Any GDG in Canada will vote for Canada region
