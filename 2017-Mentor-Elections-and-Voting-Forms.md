@@ -19,9 +19,11 @@ We have a new region - Canada, and a new mentorship for Women Techmakers Lead.
  * Please vote for Women Techmakers mentors at : [bit.ly/mentor2017-wtm](bit.ly/mentor2017-wtm)
 
 ### If you are in Mountain region 
- * There is only 1 candidate for Mountain Region. Please congratulate Sheldon McGee from GDG Phoenix for being a mentor again in Mountain region. 
+ * There is only 1 candidate for Mountain Region. Please congratulate Sheldon McGee from GDG Phoenix for being a mentor again in Mountain region. Contact Sheldon here :sheldon.mcgee@gmail.com
  * Please vote for Women Techmakers mentors at : [bit.ly/mentor2017-wtm](bit.ly/mentor2017-wtm)
 
 ### If you are in Canada region 
- * Please congratulate Dan Scott from GDG Sudbury for being a mentor again in Canada region. Dan will also help the Northeast region since he has been helping Northeast for a while. 
+ * There is only 1 candidate for Canada region. 
+Please congratulate Dan Scott from GDG Sudbury for being a mentor again in Canada region. Dan will also help the Northeast region since he has been helping Northeast for a while. 
  * Please vote for Women Techmakers mentors at : [bit.ly/mentor2017-wtm](bit.ly/mentor2017-wtm)
+
