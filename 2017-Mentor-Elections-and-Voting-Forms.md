@@ -7,8 +7,9 @@ We have a new region - Canada, and a new mentorship for Women Techmakers Lead.
 
 ### If you are in North East region 
  * **Please vote for North East Region mentors at** : [bit.ly/mentors2017-northeast](bit.ly/mentors2017-northeast)
- * **Please vote for Women Techmakers mentor at**  : [bit.ly/mentor2017-wtm](bit.ly/mentor2017-wtm)
 _Please note that, if you are in Canada, you won't vote for North east region. Go to Canada region section ;)_
+ * **Please vote for Women Techmakers mentor at**  : [bit.ly/mentor2017-wtm](bit.ly/mentor2017-wtm)
+
 
 ### If you are in Midwest region 
  * **Please vote for Midwest Region mentors at**   : [bit.ly/mentor2017-midwest](bit.ly/mentor2017-midwest)
