@@ -15,8 +15,8 @@ _Please note that, if you are in Canada, you won't vote for North east region. G
  * **Please vote for Women Techmakers mentor at**  : [bit.ly/mentor2017-wtm](https://docs.google.com/forms/d/e/1FAIpQLScxh3Xx3s93bDNNCaiBrE0qBitbUR2gqjQqKIMtC9iMgMX13Q/viewform)
 
 ### If you are in Midwest region 
- * **Please vote for Midwest Region mentors at**   : [bit.ly/mentor2017-midwest](bit.ly/mentor2017-midwest)
- * **Please vote for Women Techmakers mentor at** : [bit.ly/mentor2017-wtm](bit.ly/mentor2017-wtm)
+ * **Please vote for Midwest Region mentors at**   : [bit.ly/mentor2017-midwest](https://docs.google.com/forms/d/e/1FAIpQLSeMYTHETyNu4xbwL2mSv8Bpj0FjFTTFHU64401V4dQ47Hm_fA/viewform)
+ * **Please vote for Women Techmakers mentor at** : [bit.ly/mentor2017-wtm](https://docs.google.com/forms/d/e/1FAIpQLScxh3Xx3s93bDNNCaiBrE0qBitbUR2gqjQqKIMtC9iMgMX13Q/viewform)
 
 ### If you are in Pacific region 
  * **Please vote for Pacific Region mentors at**   : [bit.ly/mentors2017-pacific](bit.ly/mentors2017-pacific)
