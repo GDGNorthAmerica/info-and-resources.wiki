@@ -6,7 +6,7 @@ We have a new region - Canada, and a new mentor for Women Techmakers Leads.
 - If you don't know which region you are in, please go to the end and check the mapping. 
 
 ## Deadline for Voting
-Voting will be closed on 6/9, Friday.
+Voting will be closed on 6/9, Friday, 5pm PDT.
 
 ## Voting
 
