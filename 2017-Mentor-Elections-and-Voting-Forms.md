@@ -41,7 +41,7 @@ Contact Dan [here](https://coffeecode.net/)
 New York, Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut, New Jersey, Delaware, Maryland, Pennsylvania
 
 ## States in Midwest Region
-North Dakota, Minnesota, South Dakota, Wisconsin, Michigan, Ohio, Chicago, Indiana, Illinois, Iowa, Missouri, Kansas, Nebraska
+North Dakota, Minnesota, South Dakota, Wisconsin, Michigan, Ohio, Indiana, Illinois, Iowa, Missouri, Kansas, Nebraska
 
 ## States in Mountain Region
 Montana, Idaho, Wyoming, Nevada, Utah, Arizona, New Mexico
