@@ -39,20 +39,20 @@ Please congratulate Dan Scott from GDG Sudbury for being a mentor again in Canad
 Contact Dan [here](https://coffeecode.net/) 
  
 
-## States in Northeast Region
+## Northeast Region
 New York, Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut, New Jersey, Delaware, Maryland, Pennsylvania, Washington DC
 
-## States in Midwest Region
+## Midwest Region
 North Dakota, Minnesota, South Dakota, Wisconsin, Michigan, Ohio, Indiana, Illinois, Iowa, Missouri, Kansas, Nebraska
 
-## States in Mountain Region
+## Mountain Region
 Montana, Idaho, Wyoming, Nevada, Utah, Arizona, New Mexico
 
-## States in South Region
+## South Region
 West Virginia, North Carolina, South Carolina, Georgia, Florida, Tennessee, Mississippi, Louisiana, Oklahoma, Texas
 
-## States in Pacific Region
+## Pacific Region
 Washington, Oregon, California
 
-## Provinces in Canada Region
+## Canada Region
 Any GDG in Canada will vote for Canada region
