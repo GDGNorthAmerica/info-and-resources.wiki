@@ -2,6 +2,7 @@ Please find information about 2017 GDG Mentor Elections in North America in this
 
 We have a new region - Canada, and a new mentorship for Women Techmakers Lead. 
 - Vote for 2 GDG mentors **in your region** and 1 WTM Mentor. 
+- If you don't know which region you are in, please go to the end and check the mapping. 
 
 ## Voting
 
@@ -9,7 +10,6 @@ We have a new region - Canada, and a new mentorship for Women Techmakers Lead.
  * **Please vote for North East Region mentors at** : [bit.ly/mentors2017-northeast](bit.ly/mentors2017-northeast)
 _Please note that, if you are in Canada, you won't vote for North east region. Go to Canada region section ;)_
  * **Please vote for Women Techmakers mentor at**  : [bit.ly/mentor2017-wtm](bit.ly/mentor2017-wtm)
-
 
 ### If you are in Midwest region 
  * **Please vote for Midwest Region mentors at**   : [bit.ly/mentor2017-midwest](bit.ly/mentor2017-midwest)
@@ -36,3 +36,21 @@ Contact Sheldon here : sheldon.mcgee@gmail.com
 Please congratulate Dan Scott from GDG Sudbury for being a mentor again in Canada region. Dan will also help the Northeast region since he has been helping Northeast for a while.
 Contact Dan [here](https://coffeecode.net/) 
  
+
+## States in Northeast Region
+New York, Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut, New Jersey, Delaware, Maryland, Pennsylvania
+
+## States in Midwest Region
+North Dakota, Minnesota, South Dakota, Wisconsin, Michigan, Ohio, Chicago, Indiana, Illinois, Iowa, Missouri, Kansas, Nebraska
+
+## States in Mountain Region
+Montana, Idaho, Wyoming, Nevada, Utah, Arizona, New Mexico
+
+## States in South Region
+West Virginia, North Carolina, South Carolina, Georgia, Florida, Tennessee, Mississippi, Louisiana, Oklahoma, Texas
+
+## States in Pacific Region
+Washington, Oregon, California
+
+## States in Canada Region
+British Columbia, Alberta, Saskatchewan, Ontario, Quebec, NewFoundland and Labrador
