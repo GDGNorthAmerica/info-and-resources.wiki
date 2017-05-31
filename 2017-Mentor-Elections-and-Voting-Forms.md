@@ -10,7 +10,7 @@ Voting will be closed on 6/9, Friday.
 ## Voting
 
 ### If you are in North East region 
- * **Please vote for North East Region mentors at** : [bit.ly/mentors2017-northeast](bit.ly/mentors2017-northeast)
+ * **Please vote for North East Region mentors at** : [bit.ly/mentors2017-northeast](https://docs.google.com/forms/d/e/1FAIpQLScJLHMY6yGI7itg3fd1y3w5iZi2EED_junZz9FUlHt0UWXx7w/viewform)
 _Please note that, if you are in Canada, you won't vote for North east region. Go to Canada region section ;)_
  * **Please vote for Women Techmakers mentor at**  : [bit.ly/mentor2017-wtm](bit.ly/mentor2017-wtm)
 
