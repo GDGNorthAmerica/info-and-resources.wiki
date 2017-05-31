@@ -38,7 +38,7 @@ Contact Dan [here](https://coffeecode.net/)
  
 
 ## States in Northeast Region
-New York, Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut, New Jersey, Delaware, Maryland, Pennsylvania
+New York, Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut, New Jersey, Delaware, Maryland, Pennsylvania, Washington DC
 
 ## States in Midwest Region
 North Dakota, Minnesota, South Dakota, Wisconsin, Michigan, Ohio, Indiana, Illinois, Iowa, Missouri, Kansas, Nebraska
