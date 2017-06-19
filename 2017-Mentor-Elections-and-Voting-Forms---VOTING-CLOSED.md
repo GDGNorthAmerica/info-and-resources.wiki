@@ -1,3 +1,5 @@
+## VOTING CLOSED 
+
 Please find information about 2017 GDG Mentor Elections in North America in this page. Please contact nyener@google.com or momander@google.com for any questions. 
 
 We have a new region - Canada, and a new mentor for Women Techmakers Leads. 
