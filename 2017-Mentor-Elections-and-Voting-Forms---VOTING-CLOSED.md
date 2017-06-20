@@ -8,7 +8,7 @@ Northeast ->  Michael Solati, Panayiotis Varvarezis
 Pacific ->  James Cha, Justin Ribeiro 
 Southern ->  Stacy Devino, Tim Hill, Assistant Mentor : Juan Marti
 Mountain ->  Sheldon McGee 
----------------------------------------------------------------------------------
+
 
 Please find information about 2017 GDG Mentor Elections in North America in this page. Please contact nyener@google.com or momander@google.com for any questions. 
 
