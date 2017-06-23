@@ -1,4 +1,4 @@
-The most fun times of the year is around the corner. We collected all the information shared and resources about DevFest 2016 in this page. If you think there is a missing info, please ping nyener@google.com to add to the page.
+The most fun time of the year is around the corner. All the information shared and resources about DevFest 2016can be found in this page. If you think there is a missing info, please ping nyener@google.com.
 
 ## DevFest 2016 Info 
 
