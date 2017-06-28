@@ -4,3 +4,8 @@
 
 ### Expense Reimbursement Form
 [Reimbursement Form](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform)
+
+### Meetup Tracking Tool and Instructions
+[This tool](https://script.google.com/a/macros/google.com/s/AKfycbxhUrO0-2JUBpw60pc8JYt77PMESyex4b6-JNvopbTboV2JIaSL/exec?type=meetup) shows the missing event data. Select your chapter and date, and see if there is missing data. 
+
+[Instructions](https://support.google.com/developergroups/answer/7375709?hl=en&ref_topic=7375706)
