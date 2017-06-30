@@ -60,7 +60,7 @@ New York, Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticu
 North Dakota, Minnesota, South Dakota, Wisconsin, Michigan, Ohio, Indiana, Illinois, Iowa, Missouri, Kansas, Nebraska
 
 ## Mountain Region
-Montana, Idaho, Wyoming, Nevada, Utah, Arizona, New Mexico
+Montana, Idaho, Wyoming, Nevada, Utah, Arizona, New Mexico, Colorado
 
 ## South Region
 West Virginia, North Carolina, South Carolina, Georgia, Florida, Tennessee, Mississippi, Louisiana, Oklahoma, Texas
