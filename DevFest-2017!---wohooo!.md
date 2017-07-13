@@ -8,7 +8,7 @@ August 1st to November 30st
 Have 25% women speakers and 25% women attendees 
 
 ## Topics
-DevFest should include at least one Machine Learning, Tensorflow, AI talk this year. 
+DevFest should include at least one Machine Learning/Tensorflow/AI talk this year. 
 You are welcome to have sessions about other technologies.
 
 ## Format
