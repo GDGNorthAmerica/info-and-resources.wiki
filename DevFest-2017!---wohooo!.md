@@ -1,4 +1,4 @@
-![](https://media.giphy.com/media/8VuRJQmAxo6HK/giphy-downsized-large.gif)
+
 So excited for another DevFest Season. Here is the info you will need for DevFest 2017. The page will be updated once we have more info and resources. Please keep checking. 
 
 ## Date
