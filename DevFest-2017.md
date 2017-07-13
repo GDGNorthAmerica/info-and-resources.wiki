@@ -32,6 +32,8 @@ To be consider a DevFest your event should be at least 5 hours
 
 👍 io17 Codelabs : https://codelabs.developers.google.com/io2017 
 
+👍 Cloud NEXT 17 Codelabs : https://codelabs.developers.google.com/next17
+
 You can find all other code labs at [https://codelabs.developers.google.com]
 
 ## g-Content
