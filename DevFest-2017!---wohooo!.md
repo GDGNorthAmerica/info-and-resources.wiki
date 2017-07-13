@@ -27,7 +27,7 @@ To be consider a DevFest your event should be at least 5 hours
 
 You can find all other code labs at [https://codelabs.developers.google.com]
 
-g-Content
+## g-Content
 
 You can also use the [gContent](https://drive.google.com/drive/u/1/folders/0B55wxScz_BJtfjJGekY1dE1CcXNsWGpYZlN0Y2k3QnpIV2UwZHg0RE10ck8zbzZFdE1PM1U) for your code labs.
 
@@ -38,7 +38,7 @@ will be added here
 
 ## Sponsorship
 
-Please submit your sponsorship request 
+Please submit the [sponsorship request form](https://docs.google.com/forms/d/e/1FAIpQLScOwZvDiF_8hdvhJVbyKr7Lou2Hz3BhJRU15iEYB3oBrcfAmQ/viewform) by August 1st
 
 ## Speakers
 
