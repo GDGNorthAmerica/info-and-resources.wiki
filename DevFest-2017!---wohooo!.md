@@ -4,6 +4,9 @@ So excited for another DevFest Season. Here is the info you will need for DevFes
 ## Date
 August 1st to November 30st
 
+## Goal 
+Have %25 women speakers and women attendees 
+
 ## Topics
 DevFest should include at least one Machine Learning, Tensorflow, AI talk this year. 
 You are welcome to have sessions about other technologies.
