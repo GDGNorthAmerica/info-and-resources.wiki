@@ -1,0 +1,49 @@
+![](https://media.giphy.com/media/8VuRJQmAxo6HK/giphy-downsized-large.gif)
+So excited for another DevFest Season. Here is the info you will need for DevFest 2017. The page will be updated once we have more info and resources. Please keep checking. 
+
+## Date
+August 1st to November 30st
+
+## Topics
+DevFest should include at least one Machine Learning, Tensorflow, AI talk this year. 
+You are welcome to have sessions about other technologies.
+
+## Format
+If you are planning a speaker session based event you should consider, ideally, more than one track. You can consider code labs as a 'track'.
+
+## Duration
+To be consider a DevFest your event should be at least 5 hours
+
+## Code labs
+👍 Tensorflow : https://codelabs.developers.google.com/?cat=TensorFlow
+
+👍 Firebase : https://codelabs.developers.google.com/?cat=Firebase
+
+👍 Web : https://codelabs.developers.google.com/?cat=Web
+
+👍 Cloud : https://codelabs.developers.google.com/?cat=Cloud
+
+👍 I/O Codelabs : https://codelabs.developers.google.com/io2016
+
+You can find all other code labs at [https://codelabs.developers.google.com]
+
+g-Content
+
+You can also use the [gContent](https://drive.google.com/drive/u/1/folders/0B55wxScz_BJtfjJGekY1dE1CcXNsWGpYZlN0Y2k3QnpIV2UwZHg0RE10ck8zbzZFdE1PM1U) for your code labs.
+
+
+## Organizer Guide
+
+will be added here
+
+## Sponsorship
+
+Please submit your sponsorship request 
+
+## Speakers
+
+We might find Googler speakers or GDEs in your area. Please let us know which technologies you need a speaker in the sponsorship form. No promises, but we will try.
+
+## Submit Expense
+
+Submit your expenses through [this form](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform).
