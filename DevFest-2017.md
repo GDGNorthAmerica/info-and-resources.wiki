@@ -42,7 +42,7 @@ will be added here
 
 ## Sponsorship
 
-Please submit the sponsorship request form by August 1st
+Please submit the [sponsorship request form](https://docs.google.com/forms/d/e/1FAIpQLScOwZvDiF_8hdvhJVbyKr7Lou2Hz3BhJRU15iEYB3oBrcfAmQ/viewform) by August 1st
 
 ## Speakers
 
