@@ -2,6 +2,10 @@
 
 ## What's live?
 
+### DevFest 2017 - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2017) 
+
+### GDD Extended 2017 - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Google-Developer-Days-Europe-(GDD-Europe)-and-GDD-Extended-Events) 
+
 ### Expense Reimbursement Form
 [Reimbursement Form](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform)
 
