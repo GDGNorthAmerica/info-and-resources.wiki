@@ -40,10 +40,6 @@ You can find all other code labs at [https://codelabs.developers.google.com]
 
 You can also use the [gContent](https://drive.google.com/drive/u/1/folders/0B55wxScz_BJtfjJGekY1dE1CcXNsWGpYZlN0Y2k3QnpIV2UwZHg0RE10ck8zbzZFdE1PM1U) for your code labs.
 
-## Organizer Guide
-
-will be added here
-
 ## Sponsorship
 
 Please submit the [sponsorship request form](https://docs.google.com/forms/d/e/1FAIpQLScOwZvDiF_8hdvhJVbyKr7Lou2Hz3BhJRU15iEYB3oBrcfAmQ/viewform) by August 1st
@@ -59,3 +55,14 @@ Submit your expenses through [this form](https://docs.google.com/forms/d/e/1FAIp
 ## DevFest 2017 North America Calendar
 
 [calendar](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2017-Calendar)
+
+///////////////////
+## Organizer Guide
+
+Organizer guide can be found [here](https://docs.google.com/presentation/d/19XKqGQT7NNeoXuZjoFwuGHPBzeTvndLSy5YRXXhIOko/present?slide=id.gc6f73a04f_0_0)
+
+## IMPORTANT - How to register your event 
+please check [here](https://docs.google.com/presentation/d/19XKqGQT7NNeoXuZjoFwuGHPBzeTvndLSy5YRXXhIOko/present?slide=id.g15510f6bb1_0_45)
+
+## Firebase Appfest
+check [here](https://docs.google.com/presentation/d/19XKqGQT7NNeoXuZjoFwuGHPBzeTvndLSy5YRXXhIOko/present?slide=id.g23f15d39b7_6_249)
