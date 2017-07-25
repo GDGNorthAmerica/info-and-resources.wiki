@@ -1,22 +1,22 @@
 ## WTM Leads Mentor
-Rio Waller - GDG Fresno
+**Rio Waller** - GDG Fresno
 
 ## Mountain Region
-Sheldon McGee - GDG Phoenix
+**Sheldon McGee** - GDG Phoenix
 
 ## Pacific Region
-James Cha - GDG San Francisco
-Justin Ribeiro - GDG Modesto
+**James Cha** - GDG San Francisco
+**Justin Ribeiro** - GDG Modesto
 
 ## Midwest Region
-Dan Baran - GDG Chicago
-Kyle Paul - GDG Kansas City
+**Dan Baran** - GDG Chicago
+**Kyle Paul** - GDG Kansas City
 
 ## Southern Region
 Stacy Devino - GDG Dallas
-Tim Hill - GDG Columbia
-Juan Marti - GDG Puerto Rico
+**Tim Hill** - GDG Columbia
+**Juan Marti** - GDG Puerto Rico
 
 ## NorthEast Region
-Michael Solati - GDG New Heaven
-Panayiotis Varvarezis - GDG Wilmington
+**Michael Solati** - GDG New Heaven
+**Panayiotis Varvarezis** - GDG Wilmington
