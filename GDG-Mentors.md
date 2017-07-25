@@ -1,7 +1,7 @@
 ## WTM Leads Mentor
 Rio Waller - GDG Fresno
 
-## Mountain Region Mentor
+## Mountain Region
 Sheldon McGee - GDG Phoenix
 
 ## Pacific Region
