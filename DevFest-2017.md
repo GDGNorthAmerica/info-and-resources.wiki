@@ -66,3 +66,7 @@ please check [here](https://docs.google.com/presentation/d/19XKqGQT7NNeoXuZjoFwu
 
 ## Firebase Appfest
 The Firebase team may be able to provide additional budget, check [here](https://docs.google.com/presentation/d/19XKqGQT7NNeoXuZjoFwuGHPBzeTvndLSy5YRXXhIOko/present?slide=id.g23f15d39b7_6_249)
+
+## Flutter
+The Flutter team may be also able to provide additional budget. Check out https://flutter.io and let us know if you are including a Flutter session!
+
