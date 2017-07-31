@@ -65,4 +65,4 @@ Organizer guide can be found [here](https://docs.google.com/presentation/d/19XKq
 please check [here](https://docs.google.com/presentation/d/19XKqGQT7NNeoXuZjoFwuGHPBzeTvndLSy5YRXXhIOko/present?slide=id.g15510f6bb1_0_45)
 
 ## Firebase Appfest
-check [here](https://docs.google.com/presentation/d/19XKqGQT7NNeoXuZjoFwuGHPBzeTvndLSy5YRXXhIOko/present?slide=id.g23f15d39b7_6_249)
+The Firebase team may be able to provide additional budget, check [here](https://docs.google.com/presentation/d/19XKqGQT7NNeoXuZjoFwuGHPBzeTvndLSy5YRXXhIOko/present?slide=id.g23f15d39b7_6_249)
