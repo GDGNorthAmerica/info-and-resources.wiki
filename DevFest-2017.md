@@ -68,5 +68,6 @@ please check [here](https://docs.google.com/presentation/d/19XKqGQT7NNeoXuZjoFwu
 The Firebase team may be able to provide additional budget, check [here](https://docs.google.com/presentation/d/19XKqGQT7NNeoXuZjoFwuGHPBzeTvndLSy5YRXXhIOko/present?slide=id.g23f15d39b7_6_249)
 
 ## Flutter
-The Flutter team may be also able to provide additional budget. Check out https://flutter.io and let us know if you are including a Flutter session!
+The Flutter team may be also able to provide additional budget. Check out https://flutter.io and let us know if you are including a Flutter session! 
+Send an email to Nilay (nyener@google.com) about your Flutter plans and to request for additional budget. 
 
