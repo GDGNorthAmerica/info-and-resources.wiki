@@ -6,7 +6,7 @@
 
 ## Pacific Region
 **James Cha** - GDG San Francisco
-**Justin Ribeiro** - GDG Modesto
+**Justin Ribeiro** - GDG Oakdale | GDE
 
 ## Midwest Region
 **Dan Baran** - GDG Chicago
