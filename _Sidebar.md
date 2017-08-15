@@ -1,3 +1,4 @@
+## Resources
 * [Code of Conduct](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Code-of-Conduct)
 * [Communications](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Communications)
 * [Running a Meetup](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Meetups)
