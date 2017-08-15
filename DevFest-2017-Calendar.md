@@ -5,7 +5,6 @@ ex. DevFest SF -  Oct 33rd 2017
 * DevFest Philadelphia - Sept 16th 2017
 * [AndroidTO](http://androidto.com) (Toronto) - Sept 20th 2017
   * [Call for Papers](https://goo.gl/forms/MuPmzLlwkY5PGzrs1)
-* DevFest Hudson Valley - Sept 30th 2017
 * [DevFest Pittsburgh](https://www.meetup.com/gdg-pitt/events/241107213/) - Sept 30th 2017
 * [DevFest Washington DC](http://www.devfestdc.org/) - Oct 09th 2017
 * DevFest Boston - Oct 13th-14th 2017
@@ -16,6 +15,7 @@ ex. DevFest SF -  Oct 33rd 2017
   * [FB Event Page](https://www.facebook.com/events/272514829884387)
 * DevFest San Francisco - Oct 28, 2017 9:00am - 4:30pm
   * [Call for Speaking Proposal - Due Sept 9th](https://docs.google.com/forms/d/e/1FAIpQLSdRLQvdlst_NSTSJdruM0qSUyi-6rzBorITvHCNPb9tSOtKuQ/viewform)
+* DevFest Hudson Valley - Late Oct (may merge with NYC)
 * DevFest Baltimore - Nov 3rd 2017
 * DevFest Sudbury - Nov 4th 2017
 * [DevFest New Haven](https://devfestnh.com/) - Nov 4th-5th 2017
