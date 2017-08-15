@@ -12,6 +12,7 @@ ex. DevFest SF -  Oct 33rd 2017
   * [Call for Papers](https://goo.gl/forms/xYVF10UKEFK5YNHK2)
   * [FB Event Page](https://www.facebook.com/events/272514829884387)
 * DevFest Baltimore - Nov 3rd 2017
+* DevFest Sudbury - Nov 4th 2017
 * [DevFest New Haven](https://devfestnh.com/) - Nov 4th-5th 2017
 * [DevFest Capital Region](https://gdgcapitalregion.bitbucket.io/) - Nov 04th 2017
 * [DevFest Hampton Roads](http://hrdevfest.org/) - Nov 10th 2017
