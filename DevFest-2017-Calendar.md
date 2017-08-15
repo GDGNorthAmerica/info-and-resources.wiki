@@ -3,10 +3,13 @@ Please put add when your Devfest is going to be.
 ex. DevFest SF -  Oct 33rd 2017 
 
 * DevFest Philadelphia - Sept 16th 2017
+* [AndroidTO](http://androidto.com) (Toronto) - Sept 20th 2017
+  * [Call for Papers](https://goo.gl/forms/MuPmzLlwkY5PGzrs1)
 * DevFest Hudson Valley - Sept 30th 2017
 * [DevFest Pittsburgh](https://www.meetup.com/gdg-pitt/events/241107213/) - Sept 30th 2017
 * [DevFest Washington DC](http://www.devfestdc.org/) - Oct 09th 2017
 * DevFest Boston - Oct 13th-14th 2017
+* DevFest Cloud Vancouver - Oct 15th 2017
 * DevFest Bronx - Oct 21st 2017
 * Valley DevFest - Oct 22nd 2017
   * [Call for Papers](https://goo.gl/forms/xYVF10UKEFK5YNHK2)
@@ -17,6 +20,7 @@ ex. DevFest SF -  Oct 33rd 2017
 * [DevFest Capital Region](https://gdgcapitalregion.bitbucket.io/) - Nov 04th 2017
 * [DevFest Hampton Roads](http://hrdevfest.org/) - Nov 10th 2017
 * [DevFest FL](https://devfestflorida.org/) - Nov 11th 2017
+* DevFest Montreal Android - Nov 11th 2017
 * DevFest New Hampshire - Nov 11th 2017
 * [DevFest New York City](https://devfestnyc.com/) - Dec 2nd-3rd 2017
 * [DevFest KC](https://devfestkc.com/) - Feb 17th 2018
