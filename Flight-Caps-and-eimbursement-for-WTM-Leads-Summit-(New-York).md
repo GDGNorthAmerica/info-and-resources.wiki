@@ -3,7 +3,8 @@ Please find the flight caps for WTM Leads Summit North America (October 13-14)
 * If you can't find any flight within the cap, please contact nyener@google.com
 * If you are not flying but driving or taking a train, we can still reimburse you. Please save the receipts. 
 
-Please buy your tickets and submit the [reimbursement form](https://docs.google.com/forms/d/e/1FAIpQLSeVMPF9g4EMmuhO8ROfYkayHMLcBJJ15roD2qmiT_2Kft_D9Q/viewform). 
+* Please buy your tickets and submit the [reimbursement form](https://docs.google.com/forms/d/e/1FAIpQLSeVMPF9g4EMmuhO8ROfYkayHMLcBJJ15roD2qmiT_2Kft_D9Q/viewform). 
+* We will reimburse you in 10 business days after you submit the form.
 
 Albany $400
 
