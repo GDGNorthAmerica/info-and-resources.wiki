@@ -24,6 +24,8 @@ Fresno $600
 
 Kansas City $400
 
+Madison $450 
+
 Minneapolis $350
 
 Mount Pleasant $250
