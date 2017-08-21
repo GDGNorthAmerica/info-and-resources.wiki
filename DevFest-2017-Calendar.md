@@ -15,7 +15,7 @@ ex. DevFest SF -  Oct 33rd 2017
   * [FB Event Page](https://www.facebook.com/events/272514829884387)
 * DevFest BayFest [San Francisco, Oakdale, Berkley, Fremont] -  
   Berkley - Codelab - Oct 22, 2017  
-  San Francisco - Conference - Oct 28, 2017 9:00am - 4:30pm
+  San Francisco - Conference - Oct 28, 2017 9:00am - 4:30pm  
   Fremont - Hackathon - Nov 4 - 5, 2017  
   * [Call for Speaking Proposal - Due Sept 9th](https://docs.google.com/forms/d/e/1FAIpQLSdRLQvdlst_NSTSJdruM0qSUyi-6rzBorITvHCNPb9tSOtKuQ/viewform)  
 * DevFest Hudson Valley - Late Oct (may merge with NYC)
