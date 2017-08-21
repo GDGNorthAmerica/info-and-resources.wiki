@@ -63,7 +63,7 @@ North Dakota, Minnesota, South Dakota, Wisconsin, Michigan, Ohio, Indiana, Illin
 Montana, Idaho, Wyoming, Nevada, Utah, Arizona, New Mexico, Colorado
 
 ## South Region
-West Virginia, North Carolina, South Carolina, Georgia, Florida, Tennessee, Mississippi, Louisiana, Oklahoma, Texas
+West Virginia, North Carolina, South Carolina, Georgia, Florida, Tennessee, Mississippi, Louisiana, Oklahoma, Texas, Puerto Rico
 
 ## Pacific Region
 Washington, Oregon, California
