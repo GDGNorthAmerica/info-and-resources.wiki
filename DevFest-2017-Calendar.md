@@ -13,8 +13,12 @@ ex. DevFest SF -  Oct 33rd 2017
 * Valley DevFest - Oct 22nd 2017
   * [Call for Papers](https://goo.gl/forms/xYVF10UKEFK5YNHK2)
   * [FB Event Page](https://www.facebook.com/events/272514829884387)
-* DevFest San Francisco - Oct 28, 2017 9:00am - 4:30pm
-  * [Call for Speaking Proposal - Due Sept 9th](https://docs.google.com/forms/d/e/1FAIpQLSdRLQvdlst_NSTSJdruM0qSUyi-6rzBorITvHCNPb9tSOtKuQ/viewform)
+* DevFest BayFest [San Francisco, Oakdale, Berkley, Fremont] -
+  Berkley - Codelab - Oct 22, 2017 
+  San Francisco - Conference - Oct 28, 2017 9:00am - 4:30pm
+* [Call for Speaking Proposal - Due Sept 9th]
+  Fremont - Hackathon - Nov 4 - 5, 2017
+  (https://docs.google.com/forms/d/e/1FAIpQLSdRLQvdlst_NSTSJdruM0qSUyi-6rzBorITvHCNPb9tSOtKuQ/viewform)
 * DevFest Hudson Valley - Late Oct (may merge with NYC)
 * DevFest Baltimore - Nov 3rd 2017
 * DevFest Sudbury - Nov 4th 2017
