@@ -67,9 +67,14 @@ please check [here](https://docs.google.com/presentation/d/19XKqGQT7NNeoXuZjoFwu
 ## Firebase Appfest
 The Firebase team may be able to provide additional budget, check [here](https://docs.google.com/presentation/d/19XKqGQT7NNeoXuZjoFwuGHPBzeTvndLSy5YRXXhIOko/present?slide=id.g23f15d39b7_6_249)
 
-## Flutter
+## Flutter Support
 The Flutter team may be also able to provide additional budget. Check out https://flutter.io and let us know if you are including a Flutter session! 
 Send an email to Nilay (nyener@google.com) about your Flutter plans and to request for additional budget. 
 
-## Assistant
+## Assistant Support
 Please find the full organizer guide with all information here: [https://goo.gl/ixa8FP](https://goo.gl/ixa8FP). In order to apply for support, fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLScLyBuF3nHgLe8GvHuIKB1TSX7IPYwBHmI-4Z2L5geF4U7fIg/viewform) (the first wave of reviews happens on Sep. 8th). In case you have any questions, feel free to reach out to nyener@google.com and Katha (our team’s point of contact for Assistant - klindenthal@google.com).
+
+## Women Techmakers Support
+WTM team provided $10K to support DevFests in North America. 
+If there is a woman speaker that you would like to invite to your DevFest, you can request budget for the travel expenses of the speaker. 
+Please submit [this form](https://docs.google.com/forms/d/e/1FAIpQLSdm3N9zB9IDAvwB7lAGmykJWKV3S9e0Z0zgWuNlyUIpZjqB0w/viewform) and send us details. Expect a confirmation email before you confirm the speaker. 
