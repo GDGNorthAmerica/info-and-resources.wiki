@@ -71,3 +71,5 @@ The Firebase team may be able to provide additional budget, check [here](https:/
 The Flutter team may be also able to provide additional budget. Check out https://flutter.io and let us know if you are including a Flutter session! 
 Send an email to Nilay (nyener@google.com) about your Flutter plans and to request for additional budget. 
 
+## Assistant
+Please find the full organizer guide with all information here: [https://goo.gl/ixa8FP](https://goo.gl/ixa8FP). In order to apply for support, fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLScLyBuF3nHgLe8GvHuIKB1TSX7IPYwBHmI-4Z2L5geF4U7fIg/viewform) (the first wave of reviews happens on Sep. 8th). In case you have any questions, feel free to reach out to me or Katha (our team’s point of contact for Assistant - klindenthal@google.com).
