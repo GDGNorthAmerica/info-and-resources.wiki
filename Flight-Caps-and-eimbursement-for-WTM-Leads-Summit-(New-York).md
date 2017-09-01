@@ -42,6 +42,8 @@ Quebec $350
 
 San Francisco $450
 
+Seattle $400
+
 Sudbury $350
 
 Tampa $250
