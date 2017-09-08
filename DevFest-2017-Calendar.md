@@ -2,6 +2,7 @@ Please put add when your Devfest is going to be.
 
 ex. DevFest SF -  Oct 33rd 2017 
 
+* [DevFest Atlanta](https://gdgatlanta.xyz/) - November 4, 2017
 * DevFest Philadelphia - Sept 16th 2017
 * [AndroidTO](http://androidto.com) (Toronto) - Sept 20th 2017
   * [Call for Papers](https://goo.gl/forms/MuPmzLlwkY5PGzrs1)
