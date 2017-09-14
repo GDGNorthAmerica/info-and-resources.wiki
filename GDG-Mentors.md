@@ -22,3 +22,6 @@
 ## NorthEast Region
 * **Michael Solati** - GDG New Heaven
 * **Panayiotis Varvarezis** - GDG Wilmington
+
+## Canada
+* **Dan Scott** - GDG Sudbury
