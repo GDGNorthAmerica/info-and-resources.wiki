@@ -25,3 +25,21 @@
 
 ## Canada
 * **Dan Scott** - GDG Sudbury
+
+**Northeast Region**
+New York, Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut, New Jersey, Delaware, Maryland, Pennsylvania, Washington DC
+
+**Midwest Region**
+North Dakota, Minnesota, South Dakota, Wisconsin, Michigan, Ohio, Indiana, Illinois, Iowa, Missouri, Kansas, Nebraska
+
+**Mountain Region**
+Montana, Idaho, Wyoming, Nevada, Utah, Arizona, New Mexico, Colorado
+
+**South Region**
+West Virginia, North Carolina, South Carolina, Georgia, Florida, Tennessee, Mississippi, Louisiana, Oklahoma, Texas, Puerto Rico
+
+**Pacific Region**
+Washington, Oregon, California
+
+**Canada Region**
+Any GDG in Canada will vote for Canada region
