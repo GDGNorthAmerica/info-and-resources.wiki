@@ -1,3 +1,6 @@
+GDG Mentors are great GDG organizers in the following regions who mentor the fellow GDG organizers in their region for GDG related issues. They are the first channel to talk to about GDG. 
+
+
 ## WTM Leads Mentor
 * **Rio Waller** - GDG Fresno
 
