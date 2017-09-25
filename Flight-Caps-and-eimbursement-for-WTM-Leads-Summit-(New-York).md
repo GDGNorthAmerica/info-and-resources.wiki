@@ -46,6 +46,8 @@ Seattle $400
 
 Sudbury $350
 
+St Louis $450
+
 Tampa $250
 
 Toronto $300
