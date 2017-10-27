@@ -22,7 +22,7 @@ ex. DevFest SF -  Oct 33rd 2017
   * [Call for Speaking Proposal - Due Sept 9th](https://docs.google.com/forms/d/e/1FAIpQLSdRLQvdlst_NSTSJdruM0qSUyi-6rzBorITvHCNPb9tSOtKuQ/viewform)  
 * DevFest Hudson Valley - Late Oct (may merge with NYC)
 * DevFest Baltimore - Nov 3rd 2017
-* DevFest Sudbury - Nov 4th 2017
+* [DevFest Sudbury](https://devfest2017.gdgsudbury.ca) - Nov 4th 2017
 * [DevFest New Haven](https://devfestnh.com/) - Nov 4th-5th 2017
 * [DevFest Capital Region](https://gdgcapitalregion.bitbucket.io/) - Nov 04th 2017
 * [DevFest Hampton Roads](http://hrdevfest.org/) - Nov 10th 2017
