@@ -27,7 +27,7 @@ ex. DevFest SF -  Oct 33rd 2017
 * [DevFest Capital Region](https://gdgcapitalregion.bitbucket.io/) - Nov 04th 2017
 * [DevFest Hampton Roads](http://hrdevfest.org/) - Nov 10th 2017
 * [DevFest Florida](https://devfestflorida.org/) - Nov 11th 2017
-* DevFest Montreal Android - Nov 11th 2017
+* [DevFest Montreal Android](devfest2017.android-montreal.com) - Nov 18th 2017
 * DevFest New Hampshire - Nov 11th 2017
 * [DevFest New York City](https://devfestnyc.com/) - Dec 2nd-3rd 2017
 * [DevFest KC](https://devfestkc.com/) - Feb 17th 2018
