@@ -2,7 +2,6 @@
 
 ## What's live?
 
-* **DevFest 2017** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2017) 
 * **Mobile Web Certification Study Jams** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Mobile-Site-Certification-Study-Jams-2017) 
 * **Cloud Study Jams** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Study-Jam-2018Q1) 
 
