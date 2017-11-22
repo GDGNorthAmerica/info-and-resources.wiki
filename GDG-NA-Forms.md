@@ -2,11 +2,14 @@
 
 ## What's live?
 
-### DevFest 2017 - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2017) 
-### Mobile Web Certification Study Jams - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Mobile-Site-Certification-Study-Jams-2017) 
-### Cloud Study Jams - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Study-Jam-2018Q1) 
+**DevFest 2017** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2017) 
+**Mobile Web Certification Study Jams** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Mobile-Site-Certification-Study-Jams-2017) 
+**Cloud Study Jams** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Study-Jam-2018Q1) 
 
+** 2017 Holiday Parties - [link](https://docs.google.com/forms/d/e/1FAIpQLSeq8Dn5OofpRFc0zF7tu2KfdeF2rPcgmljlbZ4MxiOD01WpKA/viewform)
+** Holiday SWAG request - [link](https://docs.google.com/forms/d/e/1FAIpQLSewNGyMwiJx3PTbFK_IS5c0HpUpOfAEZfyeWRhnKAtQNXou7Q/viewform) 
 
+## Useful Links
 
 ### Expense Reimbursement Form
 [Reimbursement Form](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform)
