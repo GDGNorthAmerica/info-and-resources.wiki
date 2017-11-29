@@ -14,7 +14,7 @@ Google-hosted badges that attendees can use in their online profiles and show to
 Please check out the [organizer guide](https://docs.google.com/presentation/d/1oehKapSfE3QfzwpoRd1YdyKLTQBmc_s0YgIHsjooWgk/edit#slide=id.g22fa4b5540_0_246) for the details.
 
 ## Event Registration Form 
-Register your event by submitting this form: [goo.gl/forms/fVumuIuoPlvB8AqC2](goo.gl/forms/fVumuIuoPlvB8AqC2)
+Register your event by submitting this form: [goo.gl/forms/fVumuIuoPlvB8AqC2](https://goo.gl/forms/fVumuIuoPlvB8AqC2)
 
 ## Sponsorship Request Form
 Submit [this form](https://docs.google.com/forms/d/e/1FAIpQLSeAlIqq__W1nJHvCC7Xx4hBaGhuWnf0pF-2-X_r2qu9tMCkNQ/viewform) to request funding for your Cloud Study Jam. Expect a confirmation email. 
