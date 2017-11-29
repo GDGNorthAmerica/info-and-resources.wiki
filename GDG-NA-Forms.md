@@ -5,8 +5,11 @@
 * **Mobile Web Certification Study Jams** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Mobile-Site-Certification-Study-Jams-2017) 
 * **Cloud Study Jams** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Study-Jam-2018Q1) 
 
-* **2017 Holiday Parties** - [link](https://docs.google.com/forms/d/e/1FAIpQLSeq8Dn5OofpRFc0zF7tu2KfdeF2rPcgmljlbZ4MxiOD01WpKA/viewform)
 * **Holiday SWAG Request** - [link](https://docs.google.com/forms/d/e/1FAIpQLSewNGyMwiJx3PTbFK_IS5c0HpUpOfAEZfyeWRhnKAtQNXou7Q/viewform) 
+
+## Recently live but now closed
+
+* **2017 Holiday Parties** - [link](https://docs.google.com/forms/d/e/1FAIpQLSeq8Dn5OofpRFc0zF7tu2KfdeF2rPcgmljlbZ4MxiOD01WpKA/viewform)
 
 ## Useful Links
 
