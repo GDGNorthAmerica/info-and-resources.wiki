@@ -18,3 +18,6 @@ Register your event by submitting this form: [goo.gl/forms/fVumuIuoPlvB8AqC2](ht
 
 ## Sponsorship Request Form
 Submit [this form](https://docs.google.com/forms/d/e/1FAIpQLSeAlIqq__W1nJHvCC7Xx4hBaGhuWnf0pF-2-X_r2qu9tMCkNQ/viewform) to request funding for your Cloud Study Jam. Expect a confirmation email. 
+
+## Expense Reimbursement Form
+Please make the payments your self and submit the [expense reimbursement form](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform). You will be reimbursed within 1 week. 
