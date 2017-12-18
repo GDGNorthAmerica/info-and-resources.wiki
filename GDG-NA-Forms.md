@@ -24,5 +24,5 @@
 ## Instructions To Log Attendee Number on Meetup
 [Instructions](https://support.google.com/developergroups/answer/7375709?hl=en&ref_topic=7375706)
 
-##Meetup Opt-in
+## Meetup Opt-in
 To be able to receive Global GDG announcements, you need to opt-in to email sharing on meetup. Instructions [here](https://support.google.com/developergroups/answer/7545489?hl=en&ref_topic=7377847)
