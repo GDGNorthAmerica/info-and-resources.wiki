@@ -12,8 +12,12 @@ Saramonic UWMIC9 UHF Wireless Lavalier + Handheld Microphone System with Bodypac
 
 -----------------------------
 
-- I captured Laurence Moroney of Firebase team speaking at Google Kirkland using a Samsung Chromebook Pro and YouTube creator studio. This is best option to record GDG for free, post a link to speakers deck in the YouTube video notes. 
+- I captured Laurence Moroney of Firebase team speaking at Google Kirkland using a Samsung Chromebook Pro and YouTube creator studio. https://www.youtube.com/watch?v=u0RoMjR-dy0
 
-- For best free results connect to fast wi-fi and power/charged battery. Position the notebook computer camera on and close to the speaker to capture quality picture and audio. 
+- This is best free option to record GDG. Post a link to speakers deck in the YouTube video notes. 
+
+- For best results connect to fast wi-fi and power/charged battery. Position the notebook computer camera on and close to the speaker to capture quality picture and audio. 
      
 GDG organizers currently find YouTube Creator Studio beta on their GDG Chapter page right hand drop down menu under Chapter logo and your user name (make sure you are signed into YouTube with your correct GDG email identity to access YT Creator Studio).       
+
+-----------------------------
