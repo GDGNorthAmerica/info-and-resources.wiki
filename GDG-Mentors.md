@@ -3,6 +3,7 @@ GDG Mentors are great GDG organizers in the following regions who mentor the fel
 
 ## WTM Leads Mentor
 * **Rio Waller** - GDG Fresno
+* **Margaret Maynard-Reid** - GDG Seattle
 
 ## Mountain Region
 * **Sheldon McGee** - GDG Phoenix
