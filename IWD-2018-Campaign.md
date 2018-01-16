@@ -11,6 +11,7 @@ Send an email to Nilay so she can check(nyener@google.com)
 
 ## Do I have to be a WTM lead to run an IWD 18 meetup?
 We encourage all the GDG and Google Cloud Dev Community chapters' organizers to have a Women Techmakers Lead in the community to drive diversity and inclusion activities. WTM Leads don't have to be women. Any gender can apply to become a WTM Lead who wants to bring diversity and inclusion into place. 
+If you are not a WTM Lead or don't have a WTM Lead in your chapter, you can still run this event to recognize women in your community. This may also be a good opportunity to recruit a WTM Lead to your GDG. 
 
 ## IWD 18 Meetups
 To celebrate and recognize women in your community, run a IWD18 meetup between **March 1st and April 30th**. Invite women and non binary people to speak and attend at your event. You can join forces with the other women in tech organizations in your city. The theme of this year is "**Building the new Horizon**" 
