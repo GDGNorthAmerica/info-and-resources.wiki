@@ -20,7 +20,7 @@ To celebrate and recognize women in your community, run a IWD18 meetup between *
 [Here](https://docs.google.com/presentation/d/e/2PACX-1vQBAJiRkQQfEmU7-b3enWw8ceZhtTdAQuwqZlcrXb75M8ebblb21sdANLrj_NptqSsxOc2tuNL0pFIk/pub?start=false&loop=false&delayms=3000&slide=id.p3) is the organizer guide about all details and resources. 
 
 ## Register Your Event 
-Register your IWD Meetup using [event proposal form](https://docs.google.com/presentation/d/e/2PACX-1vQBAJiRkQQfEmU7-b3enWw8ceZhtTdAQuwqZlcrXb75M8ebblb21sdANLrj_NptqSsxOc2tuNL0pFIk/pub?start=false&loop=false&delayms=3000&slide=id.p12) so we can be aware of your event. 
+Register your IWD Meetup using [event proposal form](https://docs.google.com/presentation/d/e/2PACX-1vQBAJiRkQQfEmU7-b3enWw8ceZhtTdAQuwqZlcrXb75M8ebblb21sdANLrj_NptqSsxOc2tuNL0pFIk/pub?start=false&loop=false&delayms=3000&slide=id.p12) so we can be aware of your event. This is the form in the organizer guide. 
 
 ## Create a Meetup
 Create a meetup on your GDG Chapter's meetup page using "IWD" in the title or description. This will make sure that your event will be listed on the public [WTM Map](https://www.womentechmakers.com/iwd18). 
