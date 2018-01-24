@@ -2,7 +2,7 @@
 Learn the fundamentals of the Google Cloud Platform, how to run containers on it and how to use the platform for data engineering. Attendees get free access to the labs ($70+ value).
 
 ## When can I run Cloud Study Jams? 
-Jan 1 to March 31st in 2018
+Jan 1 to April 30th in 2018
 
 ## How long does it take?
 One in-person session of 3 hours, followed by 2-8 hours of self-study.
