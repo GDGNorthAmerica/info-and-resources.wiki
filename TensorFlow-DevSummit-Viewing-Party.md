@@ -1,5 +1,3 @@
-# TensorFlow Viewing Party! 
-
 As the world is going towards to Machine Learning systems, here is a good opportunity for the GDGs: TensorFlow DevSummit Viewing Party!
 
 ## What is TensorFlow DevSummit?
