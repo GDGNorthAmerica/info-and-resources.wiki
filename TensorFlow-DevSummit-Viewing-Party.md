@@ -2,6 +2,10 @@ As the world is going towards to Machine Learning systems, here is a good opport
 
 ## What is TensorFlow DevSummit?
 TensorFlow Dev Summit brings together a diverse mix of machine learning users from around the world for a full day of highly technical talks, demos, and conversation with the TensorFlow team and community.
+
+The TensorFlow DevSummit is happening in Mountain View on March 30.
+https://www.tensorflow.org/dev-summit/
+
 ## When can I run TensorFlow DevSummit viewing party?
 The events should happen between Mar 30 to Apr 30.
 ## Event and Sponsorship Registration Form
