@@ -4,10 +4,10 @@ Excited to share that Women Techmakers and Google are supporting your Internatio
 WTM Leads are GDG organizers who run diversity and inclusion within the GDG Meetups. They are added to WTM Leads mailing group and Slack channel to connect the WTM Leads around the world. They are also listed on the public [WTM Leads directory](https://www.womentechmakers.com/directory). You don't need to be a woman to be a WTM Lead.
 
 ## How can I become a WTM Lead?
-To become a WTM Lead, apply using [this form](https://services.google.com/fb/forms/wtmapplication/) and let Nilay know about your application. (nyener@google.com)
+To become a WTM Lead, apply using [this form](https://services.google.com/fb/forms/wtmapplication/) and let Kubra know about your application. (kzengin@google.com)
 
 ## How do I know if I am a WTM Lead already?
-Send an email to Nilay so she can check(nyener@google.com)
+Send an email to Kubra so she can check (kzengin@google.com)
 
 ## Do I have to be a WTM lead to run an IWD 18 meetup?
 We encourage all the GDG and Google Cloud Dev Community chapters' organizers to have a Women Techmakers Lead in the community to drive diversity and inclusion activities. WTM Leads don't have to be women. Any gender can apply to become a WTM Lead who wants to bring diversity and inclusion into place. 
