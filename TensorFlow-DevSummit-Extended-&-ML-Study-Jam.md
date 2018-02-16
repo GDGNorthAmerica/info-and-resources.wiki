@@ -1,4 +1,4 @@
-As the world is going towards to Machine Learning systems, here is a good opportunity for the GDGs: TensorFlow DevSummit Viewing Party!
+As the world is going towards to Machine Learning systems, here is a good opportunity for the GDGs: TensorFlow DevSummit Extended and ML !
 
 ## What is TensorFlow DevSummit?
 TensorFlow Dev Summit brings together a diverse mix of machine learning users from around the world for a full day of highly technical talks, demos, and conversation with the TensorFlow team and community.
@@ -6,8 +6,12 @@ TensorFlow Dev Summit brings together a diverse mix of machine learning users fr
 The TensorFlow DevSummit is happening in Mountain View on March 30.
 https://www.tensorflow.org/dev-summit/
 
-## When can I run TensorFlow DevSummit viewing party?
+## When can I run TensorFlow DevSummit Extended?
 The events should happen between Mar 30 to Apr 30.
+
+## Machine Learning Study Jam
+You can add a study jam to your Tensorflow DevSummit Extended event. You can choose to do both together, or either one separately. The Study Jam training will take ~4 hours and requires attendees to bring laptops, so please plan for the time and room set up (desks) in your early event planning. 
+
 ## Event and Sponsorship Registration Form
 Register your event by submitting [this form](https://docs.google.com/forms/d/e/1FAIpQLScdyqsS_n8zHjI65yM3dHaT6K_6r039tUQtSnUPZZ_DA1wQSA/viewform?usp=sf_link) 
 ## Expense Reimbursement Form
