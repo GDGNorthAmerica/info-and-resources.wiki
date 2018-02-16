@@ -1,4 +1,4 @@
-As the world is going towards to Machine Learning systems, here is a good opportunity for the GDGs: TensorFlow DevSummit Extended and ML !
+As the world is going towards to Machine Learning systems, here is a good opportunity for the GDGs: TensorFlow DevSummit Extended and ML Study Jam !
 
 ## What is TensorFlow DevSummit?
 TensorFlow Dev Summit brings together a diverse mix of machine learning users from around the world for a full day of highly technical talks, demos, and conversation with the TensorFlow team and community.
