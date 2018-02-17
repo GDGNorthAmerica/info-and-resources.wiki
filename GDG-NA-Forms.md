@@ -2,7 +2,6 @@
 
 ## What's live?
 * **TensorFlow DevSummit Viewing Party - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/TensorFlow-DevSummit-Viewing-Party)**
-* **Google I/O Interest** -  - [link](https://docs.google.com/forms/d/e/1FAIpQLSfCFDWz3qwcnOSQAxng1QMgluF_Bl2mVb_-PzwE-0a5bU5KWg/viewform)
 * **IWD 18** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/IWD-2018-Campaign)
 * **Mobile Web Certification Study Jams** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Mobile-Site-Certification-Study-Jams-2017) 
 * **Cloud Study Jams** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Study-Jam-2018Q1) 
