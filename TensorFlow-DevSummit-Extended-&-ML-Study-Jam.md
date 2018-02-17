@@ -12,6 +12,9 @@ The events should happen between Mar 30 to Apr 30.
 ## Machine Learning Study Jam
 You can add a study jam to your Tensorflow DevSummit Extended event. You can choose to do both together, or either one separately. The Study Jam training will take ~4 hours and requires attendees to bring laptops, so please plan for the time and room set up (desks) in your early event planning. Please look for the official announcement with organizer guides to arrive on Feb 28, but in the meantime, you can begin your event planning.
 
+## When can I run Machine Learning Study Jam events?
+The events should happen between Mar 1 to July 1. 
+
 ## Event and Sponsorship Registration Form
 Register your event by submitting [this form](https://docs.google.com/forms/d/e/1FAIpQLScdyqsS_n8zHjI65yM3dHaT6K_6r039tUQtSnUPZZ_DA1wQSA/viewform?usp=sf_link) 
 ## Expense Reimbursement Form
