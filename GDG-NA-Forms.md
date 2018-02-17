@@ -14,6 +14,12 @@
 
 * **2017 Holiday Parties** - [link](https://docs.google.com/forms/d/e/1FAIpQLSeq8Dn5OofpRFc0zF7tu2KfdeF2rPcgmljlbZ4MxiOD01WpKA/viewform)
 
+* **IWD 18** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/IWD-2018-Campaign)
+
+* **Mobile Web Certification Study Jams** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Mobile-Site-Certification-Study-Jams-2017) 
+
+* **Cloud Study Jams** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Study-Jam-2018Q1) 
+
 ## Useful Links
 
 ### Expense Reimbursement Form
