@@ -2,11 +2,6 @@
 
 ## What's live?
 * **TensorFlow DevSummit Extended and Machine Learning Study Jam - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/TensorFlow-DevSummit-Extended-&-ML-Study-Jam)**
-* **IWD 18** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/IWD-2018-Campaign)
-* **Mobile Web Certification Study Jams** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Mobile-Site-Certification-Study-Jams-2017) 
-* **Cloud Study Jams** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Study-Jam-2018Q1) 
-
-
 
 ## Recently live but now closed
 
