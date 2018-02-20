@@ -3,6 +3,8 @@
 ## What's live?
 * **TensorFlow DevSummit Extended and Machine Learning Study Jam - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/TensorFlow-DevSummit-Extended-&-ML-Study-Jam)**
 
+* **Actions on Google campaign - Build your Actions For Community** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Actions-on-Google-Campaign)
+
 ## Recently live but now closed
 
 * **Holiday SWAG Request** - [link](https://docs.google.com/forms/d/e/1FAIpQLSewNGyMwiJx3PTbFK_IS5c0HpUpOfAEZfyeWRhnKAtQNXou7Q/viewform) 
