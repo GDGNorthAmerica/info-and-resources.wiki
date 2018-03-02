@@ -19,6 +19,6 @@ Register your event by submitting [this form](https://docs.google.com/forms/d/e/
 
 ## Expense Reimbursement Form
 
-Once your event is approved, we'll send the instructions for the reimbursement process. 
+You can submit your expenses [here](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform). 
 
  
