@@ -1,6 +1,8 @@
 ## Reach this page at : bit.ly/gdgnaforms
 
 ## What's live?
+
+* **North America GDG Summit Registration Form** - [link](https://docs.google.com/forms/d/e/1FAIpQLSeut2wTlx--yD1XPw4LT-f2-8Yawff6FL15cvR_MG3HaRW2Gw/viewform)
 * **TensorFlow DevSummit Extended and Machine Learning Study Jam - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/TensorFlow-DevSummit-Extended-&-ML-Study-Jam)**
 
 * **Actions on Google campaign - Build your Actions For Community** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Actions-on-Google-Campaign)
