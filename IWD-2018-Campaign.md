@@ -37,6 +37,6 @@ If you are an active WTM Lead, you can attend one of the Women Techmakers Summit
 Please make the payments your self and submit the [expense reimbursement form](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform). You will be reimbursed within 1 week.
 
 ## Contact WTM Leads Mentor 
-If you have any questions about creating an IWD meetup, connect WTM leads Mentor, Rio Waller and Margaret Maynard Reid so they can help you. Feel free to reach out Nilay (nyener@google.com) to connect them. 
+If you have any questions about creating an IWD meetup, connect WTM leads Mentor, Rio Waller and Margaret Maynard Reid so they can help you. Feel free to reach out Kubra (kzengin@google.com) to connect them. 
 
 
