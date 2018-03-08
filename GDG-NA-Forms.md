@@ -8,6 +8,8 @@
 
 ## Recently live but now closed
 
+* **TensorFlow DevSummit Extended & ML Study Jams   - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/TensorFlow-DevSummit-Extended-&-ML-Study-Jam)**
+
 * **Holiday SWAG Request** - [link](https://docs.google.com/forms/d/e/1FAIpQLSewNGyMwiJx3PTbFK_IS5c0HpUpOfAEZfyeWRhnKAtQNXou7Q/viewform) 
 
 * **2017 Holiday Parties** - [link](https://docs.google.com/forms/d/e/1FAIpQLSeq8Dn5OofpRFc0zF7tu2KfdeF2rPcgmljlbZ4MxiOD01WpKA/viewform)
