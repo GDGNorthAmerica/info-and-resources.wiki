@@ -13,9 +13,7 @@ Register your event using [this form](https://events.google.com/io/extended/form
 ## Social Media
 Use #io18extended hashtag to announce/share your event on social media. 
 
-## Report
-Please make a copy of [this doc](https://docs.google.com/document/d/1n0c37e2ACMd7H-paZc4cka1hJ7_lttj9LmiS2JBd2Rw/edit#), create your report and add into [this folder](https://drive.google.com/drive/u/1/folders/0B2r8rnIrBXmzVm9tMWYwSjFhNDQ). 
 
 ## Sponsorship Request Form
 
-Please submit [this form](https://docs.google.com/forms/d/e/1FAIpQLScC9-eCccv1dyURhNxWMw_hOO5Aop6UdZimg6PpBmRh82BvFA/viewform) to request sponsorship for your event
+Please submit [this form](https://docs.google.com/forms/d/e/1FAIpQLSe0aUKIBzi2kX8vNah9J5vI-nFevJnsyakjOGf_FFT2edWOGg/viewform) to request sponsorship for your event
