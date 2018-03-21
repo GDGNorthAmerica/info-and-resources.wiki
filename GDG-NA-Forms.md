@@ -2,7 +2,7 @@
 
 ## What's live?
 
-* **Google I/O '18 Extended - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Google-IO-Extended-'18) **
+* **Google I/O '18 Extended** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Google-IO-Extended-'18)
 
 * **North America GDG Summit Registration Form** - [link](https://docs.google.com/forms/d/e/1FAIpQLSeut2wTlx--yD1XPw4LT-f2-8Yawff6FL15cvR_MG3HaRW2Gw/viewform)
 
