@@ -4,7 +4,7 @@ If you will not be in Mountain View for Google I/O this year, you can bring Goog
 
 Or if you are attending Google I/O, it is your chance to run an I/O Extended event to share your I/O experience, the new announcements and view sessions and keynote with your community.
 
-Please have a look at the **[organizer guide](https://docs.google.com/presentation/u/1/d/e/2PACX-1vSbrIW8ltfL6RY6zHHkVROAl8ixfjZf_ECqKel59VVDsFQ25BdbikSrQQeK52IT5D7UqIpoK9THvTPd/pub?start=false&loop=false&delayms=3000)**. Define a date, book your venue. 
+Please have a look at the **[organizer guide](https://docs.google.com/presentation/u/1/d/e/2PACX-1vSbrIW8ltfL6RY6zHHkVROAl8ixfjZf_ECqKel59VVDsFQ25BdbikSrQQeK52IT5D7UqIpoK9THvTPd/pub?start=false&loop=false&delayms=3000)**. Define a date, book your venue. If you would like to check [the supplemental organizer guide](https://docs.google.com/presentation/d/e/2PACX-1vS7XiiHE1X1rQXUyh_qq0pGk1Jx0xeqqN5oiIP-QYSTk0sPcyHlReGUc_6kO7h_IAlyP9bFG7Yr2Kis/pub?start=false&loop=false&delayms=3000&slide=id.g57a8513c1_0222) with codelabs. 
 
 ## Registration
 
