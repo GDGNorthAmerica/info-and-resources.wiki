@@ -27,6 +27,9 @@ Create a meetup on your GDG Chapter's meetup page using "IWD" in the title or de
 
 You can use another event tool to get registration, but you have to create a meetup so we can track of your meetup. 
 
+## Reporting
+You can submit your reports into [this folder](https://drive.google.com/corp/drive/u/1/folders/15MpqDzz1fGjVsMYkNhFKt-G9sLiYJYPa) by using [the template](https://docs.google.com/document/d/1EXLNtstvR_-Sq8IbaWSydSxl671rk3ozhRziHGvEvLE/edit#heading=h.cgw7r8c7hi9e). 
+
 ## Sponsorship Request Form
 Submit [sponsorship request form](https://docs.google.com/forms/d/e/1FAIpQLSe3bLJrUC3_rCROHdyX75Yoffkrclg_-rzrC67iMvCzDqFW7Q/viewform) and expect a confirmation email. 
 
