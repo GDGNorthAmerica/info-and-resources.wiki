@@ -7,7 +7,7 @@ The TensorFlow DevSummit is happening in Mountain View on March 30.
 https://www.tensorflow.org/dev-summit/
 
 ## When can I run TensorFlow DevSummit Extended?
-The events should happen between Mar 30 to May 15. Here is [the organizer guide](https://docs.google.com/presentation/d/1HbVI2-pecyXB9IbMXVaiv9vSBTP43JSQ_1n6569GIOo/edit#slide=id.g1b7dc6772a_0_0). 
+The events should happen between Mar 30 to May 15. Here is [the organizer guide](https://docs.google.com/presentation/d/1HbVI2-pecyXB9IbMXVaiv9vSBTP43JSQ_1n6569GIOo/edit#slide=id.g1b7dc6772a_0_0). [here](https://docs.google.com/document/d/1NohLPoN7jbRhdADWRdOdB33qcvIuLrTUV6TXMJ2txzI/edit) is the content bundle. 
 
 ## Machine Learning Study Jam
 You can add a study jam to your Tensorflow DevSummit Extended event. You can choose to do both together, or either one separately. The Study Jam training will take ~4 hours and requires attendees to bring laptops, so please plan for the time and room set up (desks) in your early event planning. Please look for the official announcement with organizer guides to arrive on Feb 28, but in the meantime, you can begin your event planning.
