@@ -20,5 +20,22 @@ Please make a copy of [this doc](https://docs.google.com/document/d/1n0c37e2ACMd
 
 Please submit [this form](https://docs.google.com/forms/d/e/1FAIpQLSe0aUKIBzi2kX8vNah9J5vI-nFevJnsyakjOGf_FFT2edWOGg/viewform) to request sponsorship for your event
 
+## Flutter Sponsorship 
+Flutter team is excited to support I/O Extended events that has Flutter content. 
+Are you interested? Submit [this sponsorship request form](https://docs.google.com/forms/d/e/1FAIpQLSdgr_Z0H4rlcxaOfBphDyUh-Ngfju8BELH_Z0nlesyB8TwHFA/viewform)! We suggest submitting form at least 2 weeks before your Extended event.
+
+To be eligible for sponsorship, you need to satisfy the following three criteria: 
+
+1) Officially participate in the I/O Extended 2018 campaign - https://events.google.com/io/extended/
+
+2) Host at least one of the following activities at your event
+- Run Flutter Codelabs (new code labs will be available by May 7, old ones will be deleted)
+- Watch Flutter I/O talks with your group members (livestream or recordings) - https://goo.gl/UDdxvd 
+- Host a Flutter talk
+
+3) Submit the following organizer survey after your event -  https://goo.gl/s21CDi
+
+Feel free to share your event photos using #flutterextended and don't forget to mention @flutterio
+
 ## Reimbursement Form
 You can submit [this form](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform) to get reimbursed. 
