@@ -25,39 +25,39 @@ Each region often has its own communication portals through mentors.  When you h
 
 ## Pacific
 ### Mentors
-* [James Cha]()
-* [Justin Riberio]
+* [James Cha] - GDG San Francisco
+* [Justin Riberio] - GDG Oakdale
 
 ### Communication Points
 * [GDG NA Pacific Region Google+ Page](https://plus.google.com/u/0/communities/105294150001638150458)
 
 ## Mountain
 ### Mentors
-* [Sheldon McGee]
+* [Sheldon McGee] - GDG Phoenix
 
 ### Communication Points
 * [Placeholder](#)
 
 ## Mid-West
 ### Mentors
-* [Kyle Paul](Contact: kyle@gdgkc.org)
-* [Dan Baran](https://plus.google.com/u/0/+DanBaran)
+* [Kyle Paul]- GDG Kansas City (Contact: kyle@gdgkc.org)
+* [Dan Baran] - GDG Chicago (https://plus.google.com/u/0/+DanBaran)
 
 ### Communication Points
 * [Placeholder](#)
 
 ## Southern
 ### Mentors
-* [Stacy Devino]
-* [Tim Hill]
+* [Stacy Devino] - GDG Dallas
+* [Tim Hill] - GDG Columbia
 
 ### Communication Points
 * [GDG NA South Region G+ Community](https://plus.google.com/u/0/communities/103347238473577736100)
 
 ## North-East
 ### Mentors
-* [Panayiotis Varvarezis]
-* [Michael Solati]
+* [Panayiotis Varvarezis] - GDG Wilmington
+* [Michael Solati] - GDG New Haven
 
 ### Communication Points
 * [GDG NA North East Region G+ Community](https://plus.google.com/b/113312010304482105418/113312010304482105418)
