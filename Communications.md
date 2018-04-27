@@ -8,7 +8,7 @@ As per Martin's email after the 2015 North American Community Summit:
 Not a member? Follow these steps:
 
 1. Go to https://plus.google.com/communities/104494343188067784886. Sign in if asked. If you see any posts you are a member and can proceed to step 4.
-2. If you see the message "Sorry, you need an invitation to join this private community", email Martin and Nilay and ask for an invitation.
+2. If you see the message "Sorry, you need an invitation to join this private community", email Martin and Kubra and ask for an invitation.
 3. We will send you an invitation via Google+ within 48 hours. Go to https://plus.google.com and check your notifications, by clicking on the red circle with a number in it. Accept the invitation to the community.
 4. To make sure you get notified about new posts, go to the community (https://plus.google.com/communities/104494343188067784886) and check that the notification bell is red and accompanied by the text "Notifications on". If it says "Notifications off", click it once to turn them on.
 
@@ -26,21 +26,21 @@ Each region often has its own communication portals through mentors.  When you h
 ## Pacific
 ### Mentors
 * [James Cha]()
+* [Justin Riberio]
 
 ### Communication Points
 * [GDG NA Pacific Region Google+ Page](https://plus.google.com/u/0/communities/105294150001638150458)
 
 ## Mountain
 ### Mentors
-* [Chris Hutt](https://plus.google.com/u/0/+ChristopherHutt)
-* [Dustin Brand](https://plus.google.com/u/0/+DustinBrand)
+* [Sheldon McGee]
 
 ### Communication Points
 * [Placeholder](#)
 
 ## Mid-West
 ### Mentors
-* [Lloyd Cledwyn](https://plus.google.com/+LloydCledwyn)
+* [Kyle Paul](Contact: kyle@gdgkc.org)
 * [Dan Baran](https://plus.google.com/u/0/+DanBaran)
 
 ### Communication Points
@@ -48,17 +48,16 @@ Each region often has its own communication portals through mentors.  When you h
 
 ## Southern
 ### Mentors
-* [Michael Prentice](https://plus.google.com/+MichaelPrentice)
-* [Bill Mote](https://plus.google.com/+BillMote)
+* [Stacy Devino]
+* [Tim Hill]
 
 ### Communication Points
 * [GDG NA South Region G+ Community](https://plus.google.com/u/0/communities/103347238473577736100)
 
 ## North-East
 ### Mentors
-* [Chida Sadayappan](https://plus.google.com/+ChidaSadayappan)
-* [Nitya Narasimhan](https://plus.google.com/+NityaNarasimhan)
-* [Dan Scott](https://plus.google.com/+DanScottCAN) _mostly for Canada_
+* [Panayiotis Varvarezis]
+* [Michael Solati]
 
 ### Communication Points
 * [GDG NA North East Region G+ Community](https://plus.google.com/b/113312010304482105418/113312010304482105418)
