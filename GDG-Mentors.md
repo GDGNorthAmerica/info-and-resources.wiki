@@ -27,11 +27,11 @@ GDG Mentors are great GDG organizers in the following regions who mentor the fel
 
 ## NorthEast Region
 * **Panayiotis Varvarezis** - GDG Wilmington
-* **Eva Sofianos - GDG Bronx
+* **Eva Sofianos** - GDG Bronx
 
 ## Canada
 * **Dan Scott** - GDG Sudbury
-* **Laurence de Villers -  GDG Montreal Android
+* **Laurence de Villers** -  GDG Montreal Android
 
 **Northeast Region**
 New York, Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut, New Jersey, Delaware, Maryland, Pennsylvania, Washington DC
