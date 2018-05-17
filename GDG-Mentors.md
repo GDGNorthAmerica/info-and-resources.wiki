@@ -10,6 +10,7 @@ GDG Mentors are great GDG organizers in the following regions who mentor the fel
 
 ## Pacific Region
 * **James Cha** - GDG San Francisco
+* **Michael Solati** - GDG Berkeley
 * **Justin Ribeiro** - GDG Oakdale | GDE
   * Contact: justin.david.ribeiro@gmail.com
   * Socials: [@justinribeiro](https://twitter.com/justinribeiro)
@@ -25,11 +26,12 @@ GDG Mentors are great GDG organizers in the following regions who mentor the fel
 * **Juan Marti** - GDG Puerto Rico
 
 ## NorthEast Region
-* **Michael Solati** - GDG New Heaven
 * **Panayiotis Varvarezis** - GDG Wilmington
+* **Eva Sofianos - GDG Bronx
 
 ## Canada
 * **Dan Scott** - GDG Sudbury
+* **Laurence de Villers -  GDG Montreal Android
 
 **Northeast Region**
 New York, Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut, New Jersey, Delaware, Maryland, Pennsylvania, Washington DC
