@@ -4,8 +4,6 @@
 
 * **Google I/O '18 Extended** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Google-IO-Extended-'18)
 
-* **North America GDG Summit Registration Form** - [link](https://docs.google.com/forms/d/e/1FAIpQLSeut2wTlx--yD1XPw4LT-f2-8Yawff6FL15cvR_MG3HaRW2Gw/viewform)
-
 * **Actions on Google campaign - Build your Actions For Community** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Actions-on-Google-Campaign)
 
 * **Machine Learning Crash Course Study Jam** - [organizer guide](https://docs.google.com/presentation/d/1LSl3LERYa-Yj6BaFXJBXEvpucG1HlyVBug4mbctVLsI/edit#slide=id.g305861ac03_0_45) & [Sponsorship form](https://docs.google.com/forms/d/16vqTuSsGQ7JZOEF3ap8bEeZWIwv9tMDKa7B2p1nlP-o/viewform)
