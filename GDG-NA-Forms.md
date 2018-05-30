@@ -2,6 +2,10 @@
 
 ## What's live?
 
+* **DevFest '18** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2018)
+
+* **Cloud Next'18 Extended** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Next-Extended-'18)
+
 * **Google I/O '18 Extended** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Google-IO-Extended-'18)
 
 * **Actions on Google campaign - Build your Actions For Community** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Actions-on-Google-Campaign)
