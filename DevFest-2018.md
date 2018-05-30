@@ -48,7 +48,9 @@ We might find Googler speakers or GDEs in your area. Please let us know which te
 
 Submit your expenses through [this form](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform).
 
-## DevFest 2017 North America Calendar
+## DevFest 2018 North America Calendar
+
+To help avoid scheduling DevFests in nearby locations on the same dates, share your planned dates here.
 
 Link will be added. 
 
