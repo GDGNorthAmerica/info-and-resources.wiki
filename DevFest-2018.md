@@ -2,7 +2,7 @@ So excited for another DevFest Season. Here is the info you will need for DevFes
 
 ## Date
 
-August 1st to November 30st
+August 1st to November 30th
 
 ## Goal
 
