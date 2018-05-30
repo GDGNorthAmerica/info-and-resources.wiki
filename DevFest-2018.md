@@ -18,7 +18,7 @@ If you are planning a speaker session based event you should consider, ideally, 
 
 ## Duration
 
-To be consider a DevFest your event should be at least 5 hours
+To be considered a DevFest your event should be at least 5 hours
 
 ## Code labs
 
