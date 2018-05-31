@@ -6,7 +6,7 @@ You can join in by running a Cloud Next Extended event in your community, stream
 You can run your event during Cloud Next or at **any date in late July to October that works for you**.
 
 ## Organizer Guide
-Organizer guide will be added here. 
+[Here](https://docs.google.com/presentation/d/15m6GUtdUXYZKEJij0mbuaGAr_-J3H-EDDs3uViTB3kM/edit#slide=id.g3b03407035_0_5) is the organizer guide. 
 
 ## Sponsorship 
 Your event will be sponsored $15/attendee. Please submit your best expected attendee number in [the registration form](https://docs.google.com/forms/d/e/1FAIpQLScagFpLROB8urJc-SIqMfXOI2L3tAEsdE2rJVg-8SRbx6ez-w/viewform). 
