@@ -1,6 +1,6 @@
 On July 24-26, the [Cloud Next](https://cloudnext.withgoogle.com/) event will take place in San Francisco. 
 
-You can join in by running a Cloud Next Extended event in your community, streaming the keynote and running a local talk or codelab. 
+You can join in by running a Cloud Next Extended event in your community, streaming the keynote and running a local talk or codelab. This year, we are providing all attendees with free Qwiklabs access. Organizers will be able to choose from Kubernetes, Machine Learning, or Google Cloud Certification labs across introductory and advanced levels. 
 
 ## Date
 You can run your event during Cloud Next or at **any date in late July to October that works for you**.
