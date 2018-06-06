@@ -17,4 +17,4 @@ Your event will be sponsored $15/attendee. Please submit your best expected atte
 
 * Please submit your expenses using [this form](https://docs.google.com/forms/d/e/1FAIpQLSf9cshyrY_J5WnQFaGl9CVXg9l-RVIp9VUVC_7JRztl-fMzUw/viewform) and add your receipts in to the folder mentioned in the form. 
 
-
+If you have any questions, please reach out to Kubra (kzengin@google.com) directly. 
