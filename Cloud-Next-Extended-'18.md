@@ -8,7 +8,7 @@ You can run your event during Cloud Next or at **any date in late July to Octobe
 ## Organizer Guide
 [Here](https://docs.google.com/presentation/d/15m6GUtdUXYZKEJij0mbuaGAr_-J3H-EDDs3uViTB3kM/edit#slide=id.g3b03407035_0_5) is the organizer guide. 
 
-Register your event 
+## Register your event 
 
 Please register your event [in this form](https://docs.google.com/forms/d/e/1FAIpQLSd2W10j5w6uhs8LVDvaSo19GNxi9XM_GufIHBMiFJALlqldHA/viewform) to have your event in our map. 
 
