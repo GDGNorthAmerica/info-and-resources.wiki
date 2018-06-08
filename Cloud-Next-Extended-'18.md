@@ -15,6 +15,6 @@ Please register your event [in this form](https://docs.google.com/forms/d/e/1FAI
 ## Sponsorship 
 Your event will be sponsored $15/attendee. Please submit your best expected attendee number in [the registration form](https://docs.google.com/forms/d/e/1FAIpQLScagFpLROB8urJc-SIqMfXOI2L3tAEsdE2rJVg-8SRbx6ez-w/viewform). 
 
-* Please submit your expenses using [this form](https://docs.google.com/forms/d/e/1FAIpQLSf9cshyrY_J5WnQFaGl9CVXg9l-RVIp9VUVC_7JRztl-fMzUw/viewform) and add your receipts in to the folder mentioned in the form. 
+* Please submit your expenses using [this form](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform) and add your receipts in to the folder mentioned in the form. 
 
 If you have any questions, please reach out to Kubra (kzengin@google.com) directly. 
