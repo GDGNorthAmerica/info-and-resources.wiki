@@ -2,6 +2,8 @@
 
 ## What's live?
 
+* **Google Developer Collections Stories** - [link](https://docs.google.com/a/google.com/forms/d/1rKax6_K5MuxVj_UrSwpfn761WlOR-bi9_A42LkSmi-8/edit?usp=drive_web)
+
 * **DevFest '18** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2018)
 
 * **Cloud Next'18 Extended** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Next-Extended-'18)
