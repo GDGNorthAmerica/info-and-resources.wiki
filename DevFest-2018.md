@@ -29,7 +29,7 @@ August 1st to November 30th
 
 ## Goal
 
-Have 25% women speakers and 25% women attendees
+Have 35% women speakers and 35% women attendees
 
 ## Topics
 
