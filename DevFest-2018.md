@@ -57,7 +57,7 @@ You can find all other code labs at [https://codelabs.developers.google.com]
 
 ## g-Content
 
-You can also use the [gContent](https://drive.google.com/drive/u/1/folders/0B55wxScz_BJtfjJGekY1dE1CcXNsWGpYZlN0Y2k3QnpIV2UwZHg0RE10ck8zbzZFdE1PM1U) for your code labs.
+You can also use the [gContent](https://drive.google.com/corp/drive/folders/0B55wxScz_BJtfjJGekY1dE1CcXNsWGpYZlN0Y2k3QnpIV2UwZHg0RE10ck8zbzZFdE1PM1U) for your code labs.
 
 ## Sponsorship
 
