@@ -29,7 +29,7 @@ August 1st to November 30th
 
 ## Goal
 
-Have 35% women speakers and 35% women attendees
+Have 35% women speakers and 35% women attendees. You can find the details [here](https://docs.google.com/document/d/1LZQYxE4eoqMtMBb8lA_7dfdNQ0t_AkWnqYwiMwhwjuQ/edit) how to increase diversity and inclusion. 
 
 ## Topics
 
