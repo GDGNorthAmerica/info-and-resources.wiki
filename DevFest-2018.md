@@ -1,4 +1,27 @@
-So excited for another DevFest Season. Here is the info you will need for DevFest 2018. The page will be updated once we have more info and resources. Please keep checking.
+So excited for another DevFest Season. 
+
+What’s a DevFest?
+
+GDG DevFests are large, community-run events that can offer speaker sessions across multiple product areas, all-day hack-a-thons, codelabs, and more. In 2018, the official DevFest Season runs from August 01st through November 30th.
+
+The page will be updated once we have more info and resources. Please keep checking.
+
+Here are the key things to do when planning for #DevFest18:
+
+* Create your event on Meetup.com using the word “DevFest” in the description
+
+* Duration of the event should be at least 5 hours
+
+* Ideally more than 1 track if organizing a speaker session based event
+
+* Hackathon - Ideally somewhere between 24-48 hours
+
+* Codelab - Ideally using one of the content bundles 
+
+* More content will be added to the [gContent folder](https://drive.google.com/corp/drive/folders/0B55wxScz_BJtfjJGekY1dE1CcXNsWGpYZlN0Y2k3QnpIV2UwZHg0RE10ck8zbzZFdE1PM1U)
+
+* As always, please consider gender diversity and inclusion in your event plans!
+
 
 ## Date
 
