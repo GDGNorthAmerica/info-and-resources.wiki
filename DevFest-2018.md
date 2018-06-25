@@ -54,8 +54,7 @@ To help avoid scheduling DevFests in nearby locations on the same dates, share y
 
 Link will be added. 
 
-///////////////////
 ## Organizer Guide
 
-Organizer Guide will be added. 
+You can find the organizer guide [here](https://docs.google.com/presentation/d/1Hcjd2BPeY2gXohCrj_Ur-6aSZjaR-0wK2J3hZ3lLwXo/edit#slide=id.g3bccc8236b_3_16).  
 
