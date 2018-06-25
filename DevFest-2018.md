@@ -1,12 +1,12 @@
 So excited for another DevFest Season. 
 
-What’s a DevFest?
+**What’s a DevFest?**
 
 GDG DevFests are large, community-run events that can offer speaker sessions across multiple product areas, all-day hack-a-thons, codelabs, and more. In 2018, the official DevFest Season runs from August 01st through November 30th.
 
 The page will be updated once we have more info and resources. Please keep checking.
 
-Here are the key things to do when planning for #DevFest18:
+Here are the key things to do when planning for **#DevFest18**:
 
 * Create your event on Meetup.com using the word “DevFest” in the description
 
