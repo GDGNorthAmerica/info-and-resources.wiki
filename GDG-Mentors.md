@@ -23,14 +23,12 @@ GDG Mentors are great GDG organizers in the following regions who mentor the fel
 ## Southern Region
 * **Stacy Devino** - GDG Dallas
 * **Tim Hill** - GDG Columbia
-* **Juan Marti** - GDG Puerto Rico
 
 ## NorthEast Region
 * **Panayiotis Varvarezis** - GDG Wilmington
 * **Eva Sofianos** - GDG Bronx
 
 ## Canada
-* **Dan Scott** - GDG Sudbury
 * **Laurence de Villers** -  GDG Montreal Android
 
 **Northeast Region**
