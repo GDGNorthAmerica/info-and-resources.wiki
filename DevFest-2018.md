@@ -39,9 +39,23 @@ DevFest should include at least one Machine Learning/Tensorflow/AI talk this yea
 
 If you are planning a speaker session based event you should consider, ideally, more than one track. You can consider code labs as a 'track'.
 
+## DevFest 2018 North America Calendar
+
+To help avoid scheduling DevFests in nearby locations on the same dates, share your planned dates here.
+
+[Calendar](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2018-Calendar)
+
+## Organizer Guide
+
+You can find the organizer guide [here](https://docs.google.com/presentation/d/1Hcjd2BPeY2gXohCrj_Ur-6aSZjaR-0wK2J3hZ3lLwXo/edit#slide=id.g3bccc8236b_3_16).  
+
 ## Duration
 
 To be considered a DevFest your event should be at least 5 hours
+
+## Speakers
+
+We might find Googler speakers or GDEs in your area. Please let us know which technologies you need a speaker in the sponsorship form. No promises, but we will try.
 
 ## Code labs
 
@@ -63,21 +77,11 @@ You can also use the [gContent](https://drive.google.com/corp/drive/folders/0B55
 
 Please submit the [sponsorship request form](https://docs.google.com/forms/d/e/1FAIpQLSf9cshyrY_J5WnQFaGl9CVXg9l-RVIp9VUVC_7JRztl-fMzUw/viewform) by August 1st
 
-## Speakers
+## Diversity & Inclusion Budget Sponsorship
 
-We might find Googler speakers or GDEs in your area. Please let us know which technologies you need a speaker in the sponsorship form. No promises, but we will try.
+WTM team provided $25K to support DevFests in the North America. If there is a woman speaker that you would like to invite to your DevFest, you can request budget for the travel expenses of the speaker. [Please submit this form](https://docs.google.com/forms/d/e/1FAIpQLSeOs1qlKrrDPAXKev-rRnCVp6Cpwq57n_Kh-y2fatfjKytPEg/viewform) and send us details. Expect a confirmation email before you confirm the speaker.
 
 ## Submit Expense
 
 Submit your expenses through [this form](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform).
-
-## DevFest 2018 North America Calendar
-
-To help avoid scheduling DevFests in nearby locations on the same dates, share your planned dates here.
-
-[Calendar](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2018-Calendar)
-
-## Organizer Guide
-
-You can find the organizer guide [here](https://docs.google.com/presentation/d/1Hcjd2BPeY2gXohCrj_Ur-6aSZjaR-0wK2J3hZ3lLwXo/edit#slide=id.g3bccc8236b_3_16).  
 
