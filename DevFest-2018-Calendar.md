@@ -4,13 +4,13 @@
 
 * GDG Denver - [DevFest Denver](https://www.meetup.com/GDG-Denver/events/250831413/) - 10/27/2018
 
-* GDG Berkeley 9/8/2018
+* GDG Berkeley - 9/8/2018
 
-* GDG Cambridge 11/16/2018
+* GDG Cambridge - 11/16/2018
 
 * GDG Chicago - [DevFest Chicago](windycity.devfest.io) 1/25/2019
 
-* GDG St. Louis 11/3/2018
+* GDG St. Louis - 11/3/2018
 
 * GDG Phoenix - [DevFest Phoenix](www.iotdevfest.com) - 1/26/2019
 
