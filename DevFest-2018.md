@@ -75,7 +75,7 @@ Submit your expenses through [this form](https://docs.google.com/forms/d/e/1FAIp
 
 To help avoid scheduling DevFests in nearby locations on the same dates, share your planned dates here.
 
-Link will be added. 
+[Calendar](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2018-Calendar)
 
 ## Organizer Guide
 
