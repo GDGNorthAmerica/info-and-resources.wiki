@@ -6,7 +6,7 @@ The “Build Actions for Your Community” event series is targeted at all level
 
 ## When can I run the events?
 
-You can run your events till July 15. 
+You can run your events till August 30. 
 
 ## Organizer Guide
 
