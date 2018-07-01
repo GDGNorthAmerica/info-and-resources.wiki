@@ -16,3 +16,7 @@
 * **GDG Phoenix** - [DevFest Phoenix](www.iotdevfest.com) - 1/26/2019
 
 * **GDG Central Florida** - [DevFest Central Florida](http://gdgcentralflorida.org) - 11/17/2018
+
+* **GDG Central Florida** - [DevFest Central Florida](http://gdgcentralflorida.org) - 11/17/2018
+
+* **GDG Cloud Vancouver** - [DevFest18](https://devfestvancouver.firebaseapp.com/) - 10/13/2018 - 10/14/2018
