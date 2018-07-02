@@ -8,7 +8,7 @@
 
 * **Cloud Next'18 Extended** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Next-Extended-'18) till October
 
-* **Actions on Google campaign - Build your Actions For Community** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Actions-on-Google-Campaign) till August 31.
+* **Actions on Google campaign - Build your Actions For Community** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Actions-on-Google-Campaign) till August 31st.
 
 ## Recently live but now closed
 
