@@ -4,15 +4,15 @@
 
 * **Google Developer Collections Stories** - [link](https://docs.google.com/a/google.com/forms/d/1rKax6_K5MuxVj_UrSwpfn761WlOR-bi9_A42LkSmi-8/edit?usp=drive_web)
 
-* **DevFest '18** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2018)
+* **DevFest '18** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2018) till November 30th. 
 
-* **Cloud Next'18 Extended** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Next-Extended-'18)
+* **Cloud Next'18 Extended** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Next-Extended-'18) till October
 
-* **Google I/O '18 Extended** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Google-IO-Extended-'18)
-
-* **Actions on Google campaign - Build your Actions For Community** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Actions-on-Google-Campaign)
+* **Actions on Google campaign - Build your Actions For Community** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Actions-on-Google-Campaign) till August 31.
 
 ## Recently live but now closed
+
+* **Google I/O '18 Extended** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Google-IO-Extended-'18)
 
 * **Machine Learning Crash Course Study Jam** - [organizer guide](https://docs.google.com/presentation/d/1LSl3LERYa-Yj6BaFXJBXEvpucG1HlyVBug4mbctVLsI/edit#slide=id.g305861ac03_0_45) & [Sponsorship form](https://docs.google.com/forms/d/16vqTuSsGQ7JZOEF3ap8bEeZWIwv9tMDKa7B2p1nlP-o/viewform)
 
