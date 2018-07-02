@@ -1,6 +1,6 @@
-Please find the flight caps for WTM Leads Summit North America (October 13-14)
+Please find the flight caps for North America WTM Summit'18 (October 5-6).
 
-* If you can't find any flight within the cap, please contact nyener@google.com
+* If you can't find any flight within the cap, please contact kzengin@google.com
 * If you are not flying but driving or taking a train, we can still reimburse you. Please save the receipts. Standard mileage rate : $0.535 per mile  [reference](https://www.irs.gov/newsroom/2017-standard-mileage-rates-for-business-and-medical-and-moving-announced)
 
 * Please buy your tickets and submit the [reimbursement form](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform). 
