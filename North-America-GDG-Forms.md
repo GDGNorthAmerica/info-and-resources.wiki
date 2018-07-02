@@ -12,9 +12,9 @@
 
 * **Actions on Google campaign - Build your Actions For Community** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Actions-on-Google-Campaign)
 
-* **Machine Learning Crash Course Study Jam** - [organizer guide](https://docs.google.com/presentation/d/1LSl3LERYa-Yj6BaFXJBXEvpucG1HlyVBug4mbctVLsI/edit#slide=id.g305861ac03_0_45) & [Sponsorship form](https://docs.google.com/forms/d/16vqTuSsGQ7JZOEF3ap8bEeZWIwv9tMDKa7B2p1nlP-o/viewform)
-
 ## Recently live but now closed
+
+* **Machine Learning Crash Course Study Jam** - [organizer guide](https://docs.google.com/presentation/d/1LSl3LERYa-Yj6BaFXJBXEvpucG1HlyVBug4mbctVLsI/edit#slide=id.g305861ac03_0_45) & [Sponsorship form](https://docs.google.com/forms/d/16vqTuSsGQ7JZOEF3ap8bEeZWIwv9tMDKa7B2p1nlP-o/viewform)
 
 * **TensorFlow DevSummit Extended & ML Study Jams   - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/TensorFlow-DevSummit-Extended-&-ML-Study-Jam)**
 
