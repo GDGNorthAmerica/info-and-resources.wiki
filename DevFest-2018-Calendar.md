@@ -1,5 +1,5 @@
 ## Here are the list of DevFest in the North America region
-* **GDG Fresno** - ValleyDevfest.com (coming soon) - 10/20/2018
+* **GDG Fresno** - ValleyDevfest.com ([Call for Papers](https://docs.google.com/forms/d/e/1FAIpQLScOISX2kfmtWjFqHtHEa118EHnhzMdpt0A2MsukAKAr7SO7nQ/viewform)) - 10/20/2018
 
 * **GDG New Haven** - [DevFest New Haven](https://devfestnh.com)-  10/27/2018
 
