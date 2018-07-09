@@ -7,6 +7,8 @@ GDG Mentors are great GDG organizers in the following regions who mentor the fel
 
 ## Mountain Region
 * **Sheldon McGee** - GDG Phoenix
+  * Contact: sheldon.mcgee@gmail.com
+  * Socials: [@tooshel](https://twitter.com/tooshel)
 
 ## Pacific Region
 * **James Cha** - GDG San Francisco
