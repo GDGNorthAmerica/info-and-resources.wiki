@@ -13,7 +13,7 @@
 
 * **GDG St. Louis** - 11/3/2018
 
-* **GDG Phoenix** - [DevFest Phoenix](www.iotdevfest.com) - 1/26/2019
+* **GDG Phoenix** - [IoT Devfest](https://www.iotdevfest.com) - 1/26/2019
 
 * **GDG Central Florida** - [DevFest Central Florida](http://gdgcentralflorida.org) - 11/17/2018
 
