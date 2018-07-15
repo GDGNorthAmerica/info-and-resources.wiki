@@ -6,8 +6,8 @@
 
 ## Current Initiatives
 * GDG DevFest
-  * [Information](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2017)
-  * [Calendar](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2017-Calendar)
+  * [Information](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2018)
+  * [Calendar](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2018-Calendar)
 * Google Developer Days Europe Extended
   * [Information](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Google-Developer-Days-Europe-(GDD-Europe)-and-GDD-Extended-Events)
 
