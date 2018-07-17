@@ -33,7 +33,7 @@ Have 35% women speakers and 35% women attendees. You can find the details [here]
 
 ## Topics
 
-DevFest should include at least one Machine Learning/Tensorflow/AI talk this year. You are welcome to have sessions about other technologies.
+DevFest should include at least one Machine Learning/Tensorflow/AI talk this year. Cloud and Android are our focus for North America as well. You are welcome to have sessions about other technologies.
 
 ## Format
 
