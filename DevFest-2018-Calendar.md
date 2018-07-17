@@ -5,7 +5,7 @@
 
 * **GDG Denver** - [DevFest Denver](https://www.meetup.com/GDG-Denver/events/250831413/) - 10/27/2018
 
-* **GDG Berkeley** - 9/8/2018
+* **GDG Berkeley** - 11/3/2018
 
 * **GDG Cambridge** - 11/16/2018
 
@@ -14,8 +14,6 @@
 * **GDG St. Louis** - 11/3/2018
 
 * **GDG Phoenix** - [IoT Devfest](https://www.iotdevfest.com) - 1/26/2019
-
-* **GDG Central Florida** - [DevFest Central Florida](http://gdgcentralflorida.org) - 11/17/2018
 
 * **GDG Central Florida** - [DevFest Central Florida](http://gdgcentralflorida.org) - 11/17/2018
 
