@@ -17,4 +17,4 @@
 
 * **GDG Central Florida** - [DevFest Central Florida](http://gdgcentralflorida.org) - 11/17/2018
 
-* **GDG Cloud Vancouver** - [DevFest18](https://devfestvancouver.firebaseapp.com/) - 10/13/2018 - 10/14/2018
+* **GDG Cloud Vancouver** - [DevFest18](https://devfestvancouver.firebaseapp.com/) - 10/20/2018 - 10/21/2018
