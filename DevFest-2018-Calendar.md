@@ -11,11 +11,11 @@
 
 * **GDG Cambridge** - 11/16/2018
 
-* **GDG Chicago** - [DevFest Chicago](windycity.devfest.io) 1/25/2019
+* **GDG Chicago** - [DevFest Chicago](windycity.devfest.io) 2/1/2019
 
 * **GDG St. Louis** - 11/3/2018
 
-* **GDG Phoenix** - [IoT Devfest](https://www.iotdevfest.com) - 2/1/2019
+* **GDG Phoenix** - [IoT Devfest](https://www.iotdevfest.com) - 1/26/2019
 
 * **GDG Central Florida** - [DevFest Central Florida](http://gdgcentralflorida.org) - 11/17/2018
 
