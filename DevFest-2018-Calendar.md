@@ -26,9 +26,9 @@
 
 * **GDG St. Louis** - 11/3/2018
 
-* **GDG Muncie ** [DevFest Muncie](https://www.meetup.com/GDG-Muncie/events/253373142/)  - 11/3/2018
+* **GDG Muncie** [DevFest Muncie](https://www.meetup.com/GDG-Muncie/events/253373142/)  - 11/3/2018
 
-* **GDG Berkeley & GDG Modesto ** - 11/3/2018
+* **GDG Berkeley & GDG Modesto** - 11/3/2018
 
 * **GDG Detroit** - 11/4/2018
 
