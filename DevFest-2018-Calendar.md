@@ -24,7 +24,7 @@
 
 * **GDG New Haven** - [DevFest New Haven](https://devfestnh.com)-  10/27/2018
 
-* **GDG Denver / GDG Northern Colorado / GDG Boulder / GDG Phoenix ** - [DevFest Denver](https://www.meetup.com/GDG-Denver/events/250831413/) - 10/27/2018
+* **GDG Denver / GDG Northern Colorado / GDG Boulder / GDG Phoenix** - [DevFest Denver](https://www.meetup.com/GDG-Denver/events/250831413/) - 10/27/2018
 
 ## **November**
 
