@@ -1,8 +1,12 @@
 ## Here are the list of DevFest in the North America region
 
+## **September**
+
 * **GDG Atlanta** - [DevFest Atlanta](devfestatl.com) - 9/22/2018
 
 * **GDG Bronx** - [DevFest Bronx](https://www.meetup.com/GDG-Bronx) - 9/22/2018
+
+## **October**
 
 * **GDG Seattle** - [DevFest Seattle](https://www.meetup.com/gdg-seattle/events/253020133/) - 10/6/2018
 
@@ -22,6 +26,8 @@
 
 * **GDG Denver** - [DevFest Denver](https://www.meetup.com/GDG-Denver/events/250831413/) - 10/27/2018
 
+## **November**
+
 * **GDG Hampton Roads** [DevFest Hampton Roads](http://hrdevfest.org/) - 11/2/2018 
 
 * **GDG St. Louis** - 11/3/2018
@@ -38,13 +44,19 @@
 
 * **GDG Cloud San Francisco** - 11/24/2018
 
+## **December**
+
 * **GDG Los Angeles** - [DevFest Los Angeles](https://www.eventbrite.com/e/devfest-los-angeles-tickets-48637325550) - 12/1/2018
 
 * **GDG New York City** - [DevFest New York](https://devfestnyc.com) - 12/8/2018 - 12/9/2018
 
 * **GDG Silicon Valley** - 12/15/2018
 
+## **January 2019**
+
 * **GDG Phoenix** - [IoT Devfest](https://www.iotdevfest.com) - 1/26/2019
+
+## **February 2019**
 
 * **GDG Chicago** - [DevFest Chicago](windycity.devfest.io) 2/1/2019
 
