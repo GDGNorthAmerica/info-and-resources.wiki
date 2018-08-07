@@ -10,7 +10,7 @@
 
 * **GDG Seattle** - [DevFest Seattle](https://www.meetup.com/gdg-seattle/events/253020133/) - 10/6/2018
 
-* **GDG San Francisco** - 10/6/2018
+* **GDG San Francisco / GDG Oakdale / GDG Fremont** - 10/6/2018
 
 * **GDG Calgary** - [DevFest Calgary](https://www.gdgcloudcalgary.com/) - 10/6/2018
 
@@ -24,7 +24,7 @@
 
 * **GDG New Haven** - [DevFest New Haven](https://devfestnh.com)-  10/27/2018
 
-* **GDG Denver** - [DevFest Denver](https://www.meetup.com/GDG-Denver/events/250831413/) - 10/27/2018
+* **GDG Denver / GDG Northern Colorado / GDG Boulder / GDG Phoenix ** - [DevFest Denver](https://www.meetup.com/GDG-Denver/events/250831413/) - 10/27/2018
 
 ## **November**
 
@@ -36,9 +36,9 @@
 
 * **GDG Berkeley & GDG Modesto** - 11/3/2018
 
-* **GDG Detroit** - 11/4/2018
+* **GDG Detroit / GDG Windsor, GDG Ann Arbor and GDG Toledo** - 11/4/2018
 
-* **GDG Cambridge** - 11/16/2018
+* **GDG Cambridge / GDG Portland-Maine / GDG New Hampshire** - 11/16/2018
 
 * **GDG Central Florida** - [DevFest Central Florida](http://gdgcentralflorida.org) - 11/17/2018
 
@@ -48,7 +48,7 @@
 
 * **GDG Los Angeles** - [DevFest Los Angeles](https://www.eventbrite.com/e/devfest-los-angeles-tickets-48637325550) - 12/1/2018
 
-* **GDG New York City** - [DevFest New York](https://devfestnyc.com) - 12/8/2018 - 12/9/2018
+* **GDG New York City / GDG Hudson Valley** - [DevFest New York](https://devfestnyc.com) - 12/8/2018 - 12/9/2018
 
 * **GDG Silicon Valley** - 12/15/2018
 
