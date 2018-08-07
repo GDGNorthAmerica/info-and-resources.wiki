@@ -1,22 +1,54 @@
 ## Here are the list of DevFest in the North America region
+
+* **GDG Atlanta** - [DevFest Atlanta](devfestatl.com) - 9/22/2018
+
+* **GDG Bronx** - [DevFest Bronx](https://www.meetup.com/GDG-Bronx) - 9/22/2018
+
+* **GDG Seattle** - [DevFest Seattle](https://www.meetup.com/gdg-seattle/events/253020133/) - 10/6/2018
+
+* **GDG San Francisco** - 10/6/2018
+
+* **GDG Calgary** - [DevFest Calgary](https://www.gdgcloudcalgary.com/) - 10/6/2018
+
 * **GDG Columbus / GDG Cincinnati** - [Ohio DevFest](https://ohiodevfest.com)-  10/13/2018
 
-* **GDG Fresno** - ValleyDevfest.com ([Call for Papers](https://docs.google.com/forms/d/e/1FAIpQLScOISX2kfmtWjFqHtHEa118EHnhzMdpt0A2MsukAKAr7SO7nQ/viewform)) - 10/20/2018
+* **GDG Fresno, GDG Modesto, GDG Visalia** - ValleyDevfest.com ([Call for Papers](https://docs.google.com/forms/d/e/1FAIpQLScOISX2kfmtWjFqHtHEa118EHnhzMdpt0A2MsukAKAr7SO7nQ/viewform)) - 10/20/2018
+
+* **GDG Capital Region** - [DevFest Capital Region](http://devfest.gdgcapitalregion.com) - 10/20/2018
+
+* **GDG Cloud Vancouver** - [DevFest18](https://devfestvancouver.firebaseapp.com/) - 10/20/2018 - 10/21/2018
 
 * **GDG New Haven** - [DevFest New Haven](https://devfestnh.com)-  10/27/2018
 
 * **GDG Denver** - [DevFest Denver](https://www.meetup.com/GDG-Denver/events/250831413/) - 10/27/2018
 
-* **GDG Berkeley** - 11/3/2018
-
-* **GDG Cambridge** - 11/16/2018
-
-* **GDG Chicago** - [DevFest Chicago](windycity.devfest.io) 2/1/2019
+* **GDG Hampton Roads** [DevFest Hampton Roads](http://hrdevfest.org/) - 11/2/2018 
 
 * **GDG St. Louis** - 11/3/2018
 
-* **GDG Phoenix** - [IoT Devfest](https://www.iotdevfest.com) - 1/26/2019
+* **GDG Muncie ** [DevFest Muncie](https://www.meetup.com/GDG-Muncie/events/253373142/)  - 11/3/2018
+
+* **GDG Berkeley & GDG Modesto ** - 11/3/2018
+
+* **GDG Detroit** - 11/4/2018
+
+* **GDG Cambridge** - 11/16/2018
 
 * **GDG Central Florida** - [DevFest Central Florida](http://gdgcentralflorida.org) - 11/17/2018
 
-* **GDG Cloud Vancouver** - [DevFest18](https://devfestvancouver.firebaseapp.com/) - 10/20/2018 - 10/21/2018
+* **GDG Cloud San Francisco** - 11/24/2018
+
+* **GDG Los Angeles** - [DevFest Los Angeles](https://www.eventbrite.com/e/devfest-los-angeles-tickets-48637325550) - 12/1/2018
+
+* **GDG New York City** - [DevFest New York](https://devfestnyc.com) - 12/8/2018 - 12/9/2018
+
+* **GDG Silicon Valley** - 12/15/2018
+
+* **GDG Phoenix** - [IoT Devfest](https://www.iotdevfest.com) - 1/26/2019
+
+* **GDG Chicago** - [DevFest Chicago](windycity.devfest.io) 2/1/2019
+
+* **GDG Twin Cities** - [DevFest Twin Cities](https://devfest.mn) 2/2/2019
+
+* **GDG Kansas City** - [DevFest Kansas City](https://devfestkc.com) - 2/22/2019
+
