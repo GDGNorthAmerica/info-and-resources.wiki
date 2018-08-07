@@ -1,10 +1,6 @@
 ## Resource for GDGs
 A collection of resources in various locations.
 
-## North America GDG Summit Feedback Report
-
-**[North America GDG Summit Feedback Report ](http://bit.ly/nagdgsummit2018feedback)**
-
 * [Launching your GDG : official requirements](https://support.google.com/developergroups/topic/2951700?hl=en&ref_topic=2847283) - includes technical requirements such as linking to the organizers' numeric G+ IDs from the chapter's G+ page to enable the ability to create events
 
 ## This Github Organization
@@ -44,6 +40,10 @@ http://gdg-garage.github.io/
 
 ### Press Release Samples
 * Sample Press Release via GDG Oakdale - https://docs.google.com/document/d/1WV2UwFVmPQ1_YRSSDY72RU8E0z84kzx-FAlzTsCydeQ
+
+## North America GDG Summit Feedback Report
+
+**[North America GDG Summit Feedback Report ](http://bit.ly/nagdgsummit2018feedback)**
 
 ## Expense Reporting
  - Here is a fantastic template version of the GDG Hudson Valley expense form: https://docs.google.com/forms/d/1DJL6fMRz3orHSjrGYTr716azlc2x0KxIMedC6j3DxwQ/edit _Thanks Nitya!_
