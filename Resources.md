@@ -1,6 +1,8 @@
 ## Resource for GDGs
 A collection of resources in various locations.
 
+## North America GDG Summit Feedback Report
+
 **[North America GDG Summit Feedback Report ](http://bit.ly/nagdgsummit2018feedback)**
 
 * [Launching your GDG : official requirements](https://support.google.com/developergroups/topic/2951700?hl=en&ref_topic=2847283) - includes technical requirements such as linking to the organizers' numeric G+ IDs from the chapter's G+ page to enable the ability to create events
