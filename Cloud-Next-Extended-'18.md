@@ -13,7 +13,7 @@ You can run your event during Cloud Next or at **any date in late July to Octobe
 Please register your event [in this form](https://docs.google.com/forms/d/e/1FAIpQLSd2W10j5w6uhs8LVDvaSo19GNxi9XM_GufIHBMiFJALlqldHA/viewform) to have your event in our map. 
 
 ## Sponsorship 
-Your event will be sponsored $15/attendee. Please submit your best expected attendee number in [the registration form](https://docs.google.com/forms/d/e/1FAIpQLScagFpLROB8urJc-SIqMfXOI2L3tAEsdE2rJVg-8SRbx6ez-w/viewform). 
+Your event will be sponsored $15/attendee. Please submit your best expected attendee number in [the sponsorship registration form](https://docs.google.com/forms/d/e/1FAIpQLScagFpLROB8urJc-SIqMfXOI2L3tAEsdE2rJVg-8SRbx6ez-w/viewform). 
 
 * Please submit your expenses using [this form](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform) and add your receipts in to the folder mentioned in the form. 
 
