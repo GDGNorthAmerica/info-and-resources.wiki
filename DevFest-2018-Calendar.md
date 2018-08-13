@@ -30,8 +30,6 @@
 
 * **GDG Hampton Roads** [DevFest Hampton Roads](http://hrdevfest.org/) - 11/2/2018 
 
-* **GDG St. Louis** - 11/3/2018
-
 * **GDG Muncie** [DevFest Muncie](https://www.meetup.com/GDG-Muncie/events/253373142/)  - 11/3/2018
 
 * **GDG Berkeley & GDG Modesto** - 11/3/2018
@@ -53,6 +51,8 @@
 * **GDG Silicon Valley** - 12/15/2018
 
 ## **January 2019**
+
+* **GDG St. Louis** - 1/26/2019
 
 * **GDG Phoenix** - [IoT Devfest](https://www.iotdevfest.com) - 1/26/2019
 
