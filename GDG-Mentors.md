@@ -12,9 +12,6 @@ GDG Mentors are great GDG organizers in the following regions who mentor the fel
 
 ## Pacific Region
 * **James Cha** - GDG San Francisco
-* **Justin Ribeiro** - GDG Oakdale | GDE
-  * Contact: justin.david.ribeiro@gmail.com
-  * Socials: [@justinribeiro](https://twitter.com/justinribeiro)
 
 ## Midwest Region
 * **Dan Baran** - GDG Chicago
