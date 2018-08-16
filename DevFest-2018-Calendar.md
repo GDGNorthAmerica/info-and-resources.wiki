@@ -8,8 +8,6 @@
 
 ## **October**
 
-* **GDG Seattle** - [DevFest Seattle](https://www.meetup.com/gdg-seattle/events/253020133/) - 10/6/2018
-
 * **GDG San Francisco / GDG Oakdale / GDG Fremont** - 10/6/2018
 
 * **GDG Calgary** - [DevFest Calgary](https://www.gdgcloudcalgary.com/) - 10/6/2018
@@ -29,6 +27,8 @@
 ## **November**
 
 * **GDG Hampton Roads** [DevFest Hampton Roads](http://hrdevfest.org/) - 11/2/2018 
+
+* **GDG Seattle** - [DevFest Seattle](https://www.meetup.com/gdg-seattle/events/253020133/) - 11/3/2018
 
 * **GDG Muncie** [DevFest Muncie](https://www.meetup.com/GDG-Muncie/events/253373142/)  - 11/3/2018
 
