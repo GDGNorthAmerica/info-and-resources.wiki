@@ -38,8 +38,6 @@
 
 * **GDG Cambridge / GDG Portland-Maine / GDG New Hampshire** - 11/16/2018
 
-* **GDG Central Florida** - [DevFest Central Florida](http://gdgcentralflorida.org) - 11/17/2018
-
 * **GDG Cloud San Francisco** - 11/24/2018
 
 ## **December**
@@ -51,6 +49,8 @@
 * **GDG Silicon Valley** - 12/15/2018
 
 ## **January 2019**
+
+* **GDG Central Florida** - [DevFest Central Florida](http://gdgcentralflorida.org) - 1/19/2019
 
 * **GDG St. Louis** - 1/26/2019
 
