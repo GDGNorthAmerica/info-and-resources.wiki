@@ -4,8 +4,6 @@
 
 * **GDG Atlanta** - [DevFest Atlanta](devfestatl.com) - 9/22/2018
 
-* **GDG Bronx** - [DevFest Bronx](https://www.meetup.com/GDG-Bronx) - 9/22/2018
-
 ## **October**
 
 * **GDG San Francisco / GDG Oakdale / GDG Fremont** - 10/6/2018
@@ -41,6 +39,8 @@
 * **GDG Cloud San Francisco** - 11/24/2018
 
 ## **December**
+
+* **GDG Bronx** - [DevFest Bronx](https://www.meetup.com/GDG-Bronx) - 12/1/2018
 
 * **GDG Los Angeles** - [DevFest Los Angeles](https://www.eventbrite.com/e/devfest-los-angeles-tickets-48637325550) - 12/1/2018
 
