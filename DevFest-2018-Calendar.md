@@ -4,6 +4,8 @@
 
 * **GDG Atlanta** - [DevFest Atlanta](devfestatl.com) - 9/22/2018
 
+* **GDG Washington DC** - [DevFest DC - Fall Edition](https://www.devfestdc.org) - 9/26/2018
+
 ## **October**
 
 * **GDG San Francisco / GDG Oakdale / GDG Fremont** - 10/6/2018
@@ -63,4 +65,3 @@
 * **GDG Twin Cities** - [DevFest Twin Cities](https://devfest.mn) 2/2/2019
 
 * **GDG Kansas City** - [DevFest Kansas City](https://devfestkc.com) - 2/22/2019
-
