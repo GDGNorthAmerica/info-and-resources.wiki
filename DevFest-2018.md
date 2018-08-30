@@ -85,7 +85,7 @@ WTM team provided $25K to support DevFests in the North America. If there is a w
 
 The ARCore Content Bundle is finally ready for your GDG DevFest workshops.  We worked with the Daydream team for you to run workshops and presentations, including a new ARCore overview tailored specifically for starting your ARCore workshops.  
 
-You can check [the overview slides ](https://docs.google.com/presentation/d/1GR1IY0dIRn8hFrso1KU912pMROXct5XzspQ2CjP5c94/edit#slide=id.g3fb154292c_0_355) and [content bundle] (https://docs.google.com/document/d/1yhBILlvcankSVJgDBIDEaiWEOYi7A8YOqnjrU0aQ5Ic/edit). 
+You can check [the overview slides ](https://docs.google.com/presentation/d/1GR1IY0dIRn8hFrso1KU912pMROXct5XzspQ2CjP5c94/edit#slide=id.g3fb154292c_0_355) and [content bundle ] (https://docs.google.com/document/d/1yhBILlvcankSVJgDBIDEaiWEOYi7A8YOqnjrU0aQ5Ic/edit). 
 
 If you would like to run this workshop, we can sponsor your event as well. 
 
