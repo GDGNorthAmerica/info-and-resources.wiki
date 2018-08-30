@@ -81,6 +81,18 @@ Please submit the [sponsorship request form](https://docs.google.com/forms/d/e/1
 
 WTM team provided $25K to support DevFests in the North America. If there is a woman speaker that you would like to invite to your DevFest, you can request budget for the travel expenses of the speaker. [Please submit this form](https://docs.google.com/forms/d/e/1FAIpQLSeOs1qlKrrDPAXKev-rRnCVp6Cpwq57n_Kh-y2fatfjKytPEg/viewform) and send us details. Expect a confirmation email before you confirm the speaker.
 
+## ARCore 
+
+The ARCore Content Bundle is finally ready for your GDG DevFest workshops.  We worked with the Daydream team for you to run workshops and presentations, including a new ARCore overview tailored specifically for starting your ARCore workshops.  
+
+You can check [the overview slides ](https://docs.google.com/presentation/d/1GR1IY0dIRn8hFrso1KU912pMROXct5XzspQ2CjP5c94/edit#slide=id.g3fb154292c_0_355) and [content bundle] (https://docs.google.com/document/d/1yhBILlvcankSVJgDBIDEaiWEOYi7A8YOqnjrU0aQ5Ic/edit). 
+
+If you would like to run this workshop, we can sponsor your event as well. 
+
+* Funding per event up to $2k, with ~30 expected attendees, lasting ~3 hours each
+
+[Here](https://docs.google.com/forms/d/1_w_zQa2lfj4Ms40OrUza0LxV-vBsjHZGZNZDsMuSbic/viewform) is the sponsorship form. 
+
 ## Submit Expense
 
 Submit your expenses through [this form](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform).
