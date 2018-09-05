@@ -8,11 +8,11 @@
 
 * **Cloud Next'18 Extended** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Next-Extended-'18) till October
 
-* **Actions on Google campaign - Build your Actions For Community** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Actions-on-Google-Campaign) till August 31st.
-
 * **Flutter Study Jam** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Flutter-Study-Jam-2018)
 
 ## Recently live but now closed
+
+* **Actions on Google campaign - Build your Actions For Community** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Actions-on-Google-Campaign) till August 31st.
 
 * **Google I/O '18 Extended** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Google-IO-Extended-'18)
 
