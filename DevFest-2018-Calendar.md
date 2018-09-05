@@ -8,8 +8,6 @@
 
 ## **October**
 
-* **GDG San Francisco / GDG Oakdale / GDG Fremont** - 10/6/2018
-
 * **GDG Calgary** - [DevFest Calgary](https://www.gdgcloudcalgary.com/) - 10/6/2018
 
 * **GDG Columbus / GDG Cincinnati** - [Ohio DevFest](https://ohiodevfest.com)-  10/13/2018
@@ -23,6 +21,8 @@
 * **GDG New Haven** - [DevFest New Haven](https://devfestnh.com)-  10/27/2018
 
 * **GDG Denver / GDG Northern Colorado / GDG Boulder / GDG Phoenix** - [DevFest Denver](https://www.meetup.com/GDG-Denver/events/250831413/) - 10/27/2018
+
+* **GDG San Francisco / GDG Oakdale / GDG Fremont** - 10/28/2018
 
 ## **November**
 
