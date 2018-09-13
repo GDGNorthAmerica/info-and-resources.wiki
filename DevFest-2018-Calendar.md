@@ -46,8 +46,6 @@
 
 * **GDG Toronto** - 11/6/2018
 
-* **GDG Portland-Maine** - 11/10/2018
-
 * **GDG Cambridge / GDG Portland-Maine / GDG New Hampshire** - 11/16/2018
 
 * **GDG Cloud San Francisco** - 11/24/2018
