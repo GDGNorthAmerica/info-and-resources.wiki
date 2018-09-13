@@ -10,7 +10,9 @@
 
 * **GDG Calgary** - [DevFest Calgary](https://www.gdgcloudcalgary.com/) - 10/6/2018
 
-* **GDG Columbus / GDG Cincinnati** - [Ohio DevFest](https://ohiodevfest.com)-  10/13/2018
+* **GDG Columbus / GDG Cincinnati** - [Ohio DevFest](https://ohiodevfest.com) - 10/13/2018
+
+* **GDG Tucson** - 10/19/2018
 
 * **GDG Fresno, GDG Modesto, GDG Visalia** - ValleyDevfest.com ([Call for Papers](https://docs.google.com/forms/d/e/1FAIpQLScOISX2kfmtWjFqHtHEa118EHnhzMdpt0A2MsukAKAr7SO7nQ/viewform)) - 10/20/2018
 
@@ -18,7 +20,9 @@
 
 * **GDG Cloud Vancouver** - [DevFest18](https://devfestvancouver.firebaseapp.com/) - 10/20/2018 - 10/21/2018
 
-* **GDG New Haven** - [DevFest New Haven](https://devfestnh.com)-  10/27/2018
+* **GDG New Haven** - [DevFest New Haven](https://devfestnh.com) - 10/27/2018
+
+* **GDG Purdue University** - 10/27/2018
 
 * **GDG Denver / GDG Northern Colorado / GDG Boulder / GDG Phoenix** - [DevFest Denver](https://www.meetup.com/GDG-Denver/events/250831413/) - 10/27/2018
 
@@ -26,15 +30,23 @@
 
 ## **November**
 
-* **GDG Hampton Roads** [DevFest Hampton Roads](http://hrdevfest.org/) - 11/2/2018 
+* **GDG Hampton Roads** - [DevFest Hampton Roads](http://hrdevfest.org/) - 11/2/2018 
 
 * **GDG Seattle** - [DevFest Seattle](https://www.meetup.com/gdg-seattle/events/253020133/) - 11/3/2018
 
-* **GDG Muncie** [DevFest Muncie](https://www.meetup.com/GDG-Muncie/events/253373142/)  - 11/3/2018
+* **GDG Muncie** - [DevFest Muncie](https://www.meetup.com/GDG-Muncie/events/253373142/) - 11/3/2018
 
 * **GDG Berkeley & GDG Modesto** - 11/3/2018
 
+* **GDG Sacramento** - 11/3/2018
+
+* **GDG Sudbury** - 11/3/2018
+
 * **GDG Detroit / GDG Windsor, GDG Ann Arbor and GDG Toledo** - 11/4/2018
+
+* **GDG Toronto** - 11/6/2018
+
+* **GDG Portland-Maine** - 11/10/2018
 
 * **GDG Cambridge / GDG Portland-Maine / GDG New Hampshire** - 11/16/2018
 
@@ -60,8 +72,10 @@
 
 ## **February 2019**
 
-* **GDG Chicago** - [DevFest Chicago](windycity.devfest.io) 2/1/2019
+* **GDG Chicago** - [DevFest Chicago](windycity.devfest.io) - 2/1/2019
 
-* **GDG Twin Cities** - [DevFest Twin Cities](https://devfest.mn) 2/2/2019
+* **GDG Twin Cities** - [DevFest Twin Cities](https://devfest.mn) - 2/2/2019
+
+* **GDG Dallas** - 2/16/2019
 
 * **GDG Kansas City** - [DevFest Kansas City](https://devfestkc.com) - 2/22/2019
