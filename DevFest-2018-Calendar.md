@@ -2,7 +2,7 @@
 
 ## **September**
 
-* **GDG Atlanta** - [DevFest Atlanta](devfestatl.com) - 9/22/2018
+* **GDG Atlanta** - [DevFest Atlanta](http://devfestatl.com/) - 9/22/2018
 
 * **GDG Washington DC** - [DevFest DC - Fall Edition](https://www.devfestdc.org) - 9/26/2018
 
