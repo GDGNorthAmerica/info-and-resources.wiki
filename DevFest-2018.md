@@ -67,7 +67,7 @@ We might find Googler speakers or GDEs in your area. Please let us know which te
 
 👍 Cloud : https://codelabs.developers.google.com/?cat=Cloud
 
-You can find all other code labs at [https://codelabs.developers.google.com]
+You can find all other code labs [here](https://codelabs.developers.google.com/devfest18).
 
 ## g-Content
 
