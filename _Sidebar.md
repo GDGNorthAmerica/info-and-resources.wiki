@@ -2,7 +2,7 @@
 * [Code of Conduct](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Code-of-Conduct)
 * [Communications](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Communications)
 * [Running a Meetup](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Meetups)
-* [Request/Reimburse Forms](https://github.com/GDGNorthAmerica/info-and-resources/wiki/GDG-NA-Forms)
+* [Request/Reimburse Forms](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform)
 
 ## Current Initiatives
 * GDG DevFest
