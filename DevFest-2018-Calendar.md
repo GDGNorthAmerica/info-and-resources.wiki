@@ -6,6 +6,8 @@
 
 * **GDG Washington DC** - [DevFest DC - Fall Edition](https://www.devfestdc.org) - 9/26/2018
 
+* **GDG Surrey** - [DevFest Surrey](https://www.meetup.com/GDG-Surrey/events/254717669/) - 9/27/2018
+
 ## **October**
 
 * **GDG Calgary** - [DevFest Calgary](https://www.gdgcloudcalgary.com/) - 10/6/2018
