@@ -58,6 +58,8 @@
 
 * **GDG Los Angeles** - [DevFest Los Angeles](https://www.eventbrite.com/e/devfest-los-angeles-tickets-48637325550) - 12/1/2018
 
+* **GDG Columbia** - [DevFest Columbia](http://meetu.ps/e/FSgQd/hqWdb/f) - 12/6/2018
+
 * **GDG New York City / GDG Hudson Valley** - [DevFest New York](https://devfestnyc.com) - 12/8/2018 - 12/9/2018
 
 * **GDG Silicon Valley** - [Website](https://www.meetup.com/gdg-silicon-valley/) - 12/15/2018
