@@ -75,7 +75,7 @@ You can also use the [gContent](https://drive.google.com/corp/drive/folders/0B55
 
 ## Sponsorship
 
-Please submit the [sponsorship request form](https://docs.google.com/forms/d/e/1FAIpQLSf9cshyrY_J5WnQFaGl9CVXg9l-RVIp9VUVC_7JRztl-fMzUw/viewform) by August 1st
+Please submit the [sponsorship request form](https://docs.google.com/forms/d/e/1FAIpQLSf9cshyrY_J5WnQFaGl9CVXg9l-RVIp9VUVC_7JRztl-fMzUw/viewform) 
 
 ## Diversity & Inclusion Budget Sponsorship
 
