@@ -52,6 +52,8 @@
 
 * **GDG Cloud San Francisco** - 11/24/2018
 
+* **GDG Montreal Android** - [Website](http://android-montreal.com) - 11/24/2018
+
 ## **December**
 
 * **GDG Bronx** - [DevFest Bronx](https://www.meetup.com/GDG-Bronx) - 12/1/2018
