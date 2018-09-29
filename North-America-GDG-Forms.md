@@ -6,11 +6,11 @@
 
 * **DevFest '18** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2018) till November 30th. 
 
-* **Cloud Next'18 Extended** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Next-Extended-'18) till October
-
 * **Flutter Study Jam** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Flutter-Study-Jam-2018)
 
 ## Recently live but now closed
+
+* **Cloud Next'18 Extended** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Next-Extended-'18) till October (if you would like to include Cloud Next content, we can still support you with funding within your DevFest) 
 
 * **Actions on Google campaign - Build your Actions For Community** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Actions-on-Google-Campaign) till August 31st.
 
