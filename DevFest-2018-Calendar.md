@@ -72,7 +72,7 @@
 
 * **GDG Central Florida** - [DevFest Central Florida](http://gdgcentralflorida.org) - 1/19/2019
 
-* **GDG St. Louis** - 1/26/2019
+* **GDG St. Louis** - [Website](https://www.meetup.com/GDGSTL/events/254042701/) - 1/26/2019
 
 * **GDG Phoenix** - [IoT Devfest](https://www.iotdevfest.com) - 1/26/2019
 
