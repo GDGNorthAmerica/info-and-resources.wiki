@@ -14,6 +14,8 @@
 
 * **GDG Columbus / GDG Cincinnati** - [Ohio DevFest](https://ohiodevfest.com) - 10/13/2018
 
+* **GDG Salt Lake** - [Website](https://www.meetup.com/GDG-Salt-Lake/events/flkdzpyxpbsb/) - 10/17/2018
+
 * **GDG Tucson** - [Website](https://womenshackathon.arizona.edu/) - 10/19/2018
 
 * **GDG Fresno, GDG Modesto, GDG Visalia** - ValleyDevfest.com ([Call for Papers](https://docs.google.com/forms/d/e/1FAIpQLScOISX2kfmtWjFqHtHEa118EHnhzMdpt0A2MsukAKAr7SO7nQ/viewform)) - 10/20/2018
