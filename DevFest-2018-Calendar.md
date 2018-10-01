@@ -30,7 +30,7 @@
 
 * **GDG Denver / GDG Northern Colorado / GDG Boulder / GDG Phoenix** - [DevFest Denver](https://www.meetup.com/GDG-Denver/events/250831413/) - 10/27/2018
 
-* **GDG San Francisco / GDG Oakdale / GDG Fremont** - 10/28/2018
+* **GDG San Francisco / GDG Fremont** - [DevFest SF](https://devfestsf.com) - 10/28/2018
 
 ## **November**
 
