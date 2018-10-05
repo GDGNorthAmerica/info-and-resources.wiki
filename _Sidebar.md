@@ -8,6 +8,3 @@
 * GDG DevFest
   * [Information](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2018)
   * [Calendar](https://github.com/GDGNorthAmerica/info-and-resources/wiki/DevFest-2018-Calendar)
-* Actions on Google Campaign
-  * [Information](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Actions-on-Google-Campaign
-)
