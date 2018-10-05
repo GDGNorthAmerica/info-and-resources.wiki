@@ -11,7 +11,3 @@
 * Actions on Google Campaign
   * [Information](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Actions-on-Google-Campaign
 )
-* Flutter Study Jams
-  * [Information](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Flutter-Study-Jam-2018)
-* Cloud Next Extended '18
-  * [Information](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Cloud-Next-Extended-'18)
