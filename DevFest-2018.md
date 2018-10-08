@@ -73,9 +73,9 @@ You can find all other code labs [here](https://codelabs.developers.google.com/d
 
 You can also use the [gContent](https://drive.google.com/corp/drive/folders/0B55wxScz_BJtfjJGekY1dE1CcXNsWGpYZlN0Y2k3QnpIV2UwZHg0RE10ck8zbzZFdE1PM1U) for your code labs.
 
-## Sponsorship
+## Registration & Sponsorship Form
 
-Please submit the [sponsorship request form](https://docs.google.com/forms/d/e/1FAIpQLSf9cshyrY_J5WnQFaGl9CVXg9l-RVIp9VUVC_7JRztl-fMzUw/viewform) 
+Please submit the [ registration & sponsorship request form](https://docs.google.com/forms/d/e/1FAIpQLSf9cshyrY_J5WnQFaGl9CVXg9l-RVIp9VUVC_7JRztl-fMzUw/viewform) 
 
 ## Diversity & Inclusion Budget Sponsorship
 
