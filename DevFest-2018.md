@@ -101,6 +101,10 @@ If you would like to run this workshop, we can sponsor your event as well.
 
 [Here](https://docs.google.com/forms/d/10GWBA4cMPIbJAtyZYCcDPfP3Qckw8q5eStAreri7J54/viewform?edit_requested=true) is the sponsorship form till September 20th!
 
+## Flutter Study Jam Sponsorship 
+
+* **Flutter Study Jam** - [link](https://github.com/GDGNorthAmerica/info-and-resources/wiki/Flutter-Study-Jam-2018)
+
 ## Submit Expense
 
 Submit your expenses through [this form](https://docs.google.com/forms/d/e/1FAIpQLSfTUuX6c9G30R3JWxW4ur06gDCB8xOSiptNWwRWd38HU3RMGw/viewform).
