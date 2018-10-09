@@ -93,7 +93,7 @@ If you would like to run this workshop, we can sponsor your event as well.
 
 [Here](https://docs.google.com/forms/d/1_w_zQa2lfj4Ms40OrUza0LxV-vBsjHZGZNZDsMuSbic/viewform) is the sponsorship form. 
 
-## Firebase Swag Sponsorship
+## Firebase Swag Sponsorship (It's over!)
 
 * Firebase is excited to support 30 DevFests that are hosting a Firebase session with swag. 
 * We will send enough swag for everyone attending the Firebase session. If possible, we will send some extra for all DevFest attendees.
