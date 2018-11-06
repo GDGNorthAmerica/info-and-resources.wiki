@@ -16,7 +16,7 @@
 
 * **GDG Tucson** - [Website](https://womenshackathon.arizona.edu/) - 10/19/2018
 
-* **GDG Fresno, GDG Modesto, GDG Visalia** - ValleyDevfest.com ([Call for Papers](https://docs.google.com/forms/d/e/1FAIpQLScOISX2kfmtWjFqHtHEa118EHnhzMdpt0A2MsukAKAr7SO7nQ/viewform)) - 10/20/2018
+* **GDG Fresno / GDG Modesto / GDG Visalia** - ValleyDevfest.com ([Call for Papers](https://docs.google.com/forms/d/e/1FAIpQLScOISX2kfmtWjFqHtHEa118EHnhzMdpt0A2MsukAKAr7SO7nQ/viewform)) - 10/20/2018
 
 * **GDG Capital Region** - [DevFest Capital Region](http://devfest.gdgcapitalregion.com) - 10/20/2018
 
@@ -38,13 +38,13 @@
 
 * **GDG Muncie** - [DevFest Muncie](https://www.meetup.com/GDG-Muncie/events/253373142/) - 11/3/2018
 
-* **GDG Berkeley & GDG Modesto** - 11/3/2018
+* **GDG Berkeley / GDG Modesto** - 11/3/2018
 
 * **GDG Sacramento** - [Website](https://sites.google.com/site/gdgsacramento/) - 11/3/2018
 
 * **GDG Sudbury** - [Website](https://www.meetup.com/GDG-Sudbury/events/254462104/) - 11/3/2018
 
-* **GDG Detroit / GDG Windsor, GDG Ann Arbor and GDG Toledo** - 11/4/2018
+* **GDG Detroit / GDG Windsor / GDG Ann Arbor / GDG Toledo** - 11/4/2018
 
 * **GDG Toronto** - [Website](https://www.meetup.com/GDG-Sudbury/events/254462104/) - 11/6/2018
 
