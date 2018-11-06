@@ -85,3 +85,5 @@
 * **GDG Kansas City** - [DevFest Kansas City](https://devfestkc.com) - 2/9/2019
 
 * **GDG Dallas** - [Website](https://www.meetup.com/gdgdallas/events/253860386/) - 2/16/2019
+
+* **GDG Missoula** - 2/23/2019
