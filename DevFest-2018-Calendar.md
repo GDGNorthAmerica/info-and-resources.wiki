@@ -52,8 +52,6 @@
 
 * **GDG Salt Lake** - [Website](https://www.meetup.com/GDG-Salt-Lake/events/flkdzpyxpbsb/) - 11/17/2018
 
-* **GDG Cloud San Francisco** - 11/24/2018
-
 * **GDG Montreal Android** - [Website](http://android-montreal.com) - 11/24/2018
 
 ## **December**
@@ -66,11 +64,13 @@
 
 * **GDG New York City / GDG Hudson Valley** - [DevFest New York](https://devfestnyc.com) - 12/8/2018 - 12/9/2018
 
-* **GDG Silicon Valley** - [Website](https://www.meetup.com/gdg-silicon-valley/) - 12/15/2018
-
 ## **January 2019**
 
 * **GDG Central Florida** - [DevFest Central Florida](http://gdgcentralflorida.org) - 1/19/2019
+
+* **GDG Silicon Valley** - [Website](https://www.meetup.com/gdg-silicon-valley/) - 1/19/2019
+
+* **GDG Cloud San Francisco** - 1/26/2019
 
 * **GDG St. Louis** - [Website](https://www.meetup.com/GDGSTL/events/254042701/) - 1/26/2019
 
