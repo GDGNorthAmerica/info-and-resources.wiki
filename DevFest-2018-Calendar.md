@@ -20,19 +20,21 @@
 
 * **GDG Tucson** - [Website](https://womenshackathon.arizona.edu/) - 10/19/2018
 
-* **GDG Fresno / GDG Modesto / GDG Visalia** - ValleyDevfest.com ([Call for Papers](https://docs.google.com/forms/d/e/1FAIpQLScOISX2kfmtWjFqHtHEa118EHnhzMdpt0A2MsukAKAr7SO7nQ/viewform)) - 10/20/2018
-
 * **GDG Cloud Vancouver** - [DevFest18](https://devfestvancouver.firebaseapp.com/) - 10/20/2018 - 10/21/2018
+
+* **GDG Fresno / GDG Modesto / GDG Visalia** - ValleyDevfest.com ([Call for Papers](https://docs.google.com/forms/d/e/1FAIpQLScOISX2kfmtWjFqHtHEa118EHnhzMdpt0A2MsukAKAr7SO7nQ/viewform)) - 10/20/2018
 
 * **GDG Capital Region** - [DevFest Capital Region](http://devfest.gdgcapitalregion.com) - 10/27/2018
 
-* **GDG New Haven** - [DevFest New Haven](https://devfestnh.com) - 10/27/2018
-
 * **GDG Purdue University** - [Website](https://www.meetup.com/gdgpurdue/events/254493861/) - 10/27/2018
+
+* **GDG New Haven** - [DevFest New Haven](https://devfestnh.com) - 10/27/2018
 
 * **GDG San Francisco / GDG Fremont** - [DevFest SF](https://devfestsf.com) - 10/28/2018
 
 ## **November**
+
+* **GDG Cloud Calgary** - [DevFest Calgary](https://www.meetup.com/gdgcloudcalgary/events/255123878/) - 11/3/2018
 
 * **GDG Seattle** - [DevFest Seattle](https://www.meetup.com/gdg-seattle/events/253020133/) - 11/3/2018
 
@@ -42,13 +44,11 @@
 
 * **GDG Sudbury** - [Website](https://www.meetup.com/GDG-Sudbury/events/254462104/) - 11/3/2018
 
-* **GDG Cloud Calgary** - [DevFest Calgary](https://www.meetup.com/gdgcloudcalgary/events/255123878/) - 11/3/2018
-
 * **GDG Toronto** - [Website](https://www.meetup.com/GDG-Sudbury/events/254462104/) - 11/6/2018
 
-* **GDG Detroit / GDG Windsor / GDG Ann Arbor / GDG Toledo** - 11/10/2018
-
 * **GDG Denver** - [DevFest Denver Family Edition](https://www.meetup.com/GDG-Denver/events/250831413/)- 11/10/2018
+
+* **GDG Detroit / GDG Windsor / GDG Ann Arbor / GDG Toledo** - 11/10/2018
 
 * **GDG Hampton Roads** - [DevFest Hampton Roads](http://hrdevfest.org/) - 11/16/2018 
 
@@ -70,15 +70,15 @@
 
 ## **January 2019**
 
-* **GDG Central Florida / GDG Tampa Bay** - [DevFest Central Florida](http://gdgcentralflorida.org) - 1/19/2019
-
 * **GDG Silicon Valley** - [Website](https://www.meetup.com/gdg-silicon-valley/) - 1/19/2019
+
+* **GDG Central Florida / GDG Tampa Bay** - [DevFest Central Florida](http://gdgcentralflorida.org) - 1/19/2019
 
 * **GDG Cloud San Francisco** - 1/26/2019
 
-* **GDG St. Louis** - [Website](https://www.meetup.com/GDGSTL/events/254042701/) - 1/26/2019
-
 * **GDG Phoenix / GDG Tucson** - [IoT Devfest](https://www.iotdevfest.com) - 1/26/2019
+
+* **GDG St. Louis** - [Website](https://www.meetup.com/GDGSTL/events/254042701/) - 1/26/2019
 
 ## **February 2019**
 
