@@ -82,6 +82,6 @@
 
 * **GDG Twin Cities** - [DevFest Twin Cities](https://devfest.mn) - 2/2/2019
 
-* **GDG Dallas** - [Website](https://www.meetup.com/gdgdallas/events/253860386/) - 2/16/2019
+* **GDG Kansas City** - [DevFest Kansas City](https://devfestkc.com) - 2/9/2019
 
-* **GDG Kansas City** - [DevFest Kansas City](https://devfestkc.com) - 2/22/2019
+* **GDG Dallas** - [Website](https://www.meetup.com/gdgdallas/events/253860386/) - 2/16/2019
