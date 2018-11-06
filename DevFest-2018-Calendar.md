@@ -1,5 +1,9 @@
 ## Here are the list of DevFest in the North America region
 
+## **June**
+
+* **GDG Washington DC** - [DevFest DC](https://www.devfestdc.org/) - 6/8/2018
+
 ## **September**
 
 * **GDG Boulder / GDG Northern Colorado** - [DevFest Fairgrounds](https://www.meetup.com/Google-Developer-Group-Boulder/events/253077832/) - 9/1/2018
