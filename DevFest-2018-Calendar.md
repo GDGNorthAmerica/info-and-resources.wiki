@@ -68,6 +68,8 @@
 
 * **GDG Columbia** - [DevFest Columbia](http://meetu.ps/e/FSgQd/hqWdb/f) - 12/6/2018
 
+* **GDG New Brunswick** - [DevFest New Brunswick](https://www.meetup.com/gdg-nb/events/256358548) - 12/8/2018
+
 ## **January 2019**
 
 * **GDG Silicon Valley** - [Website](https://www.meetup.com/gdg-silicon-valley/) - 1/19/2019
