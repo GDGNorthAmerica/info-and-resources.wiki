@@ -72,13 +72,17 @@
 
 ## **January 2019**
 
-* **GDG Silicon Valley** - [Website](https://www.meetup.com/gdg-silicon-valley/) - 1/19/2019
+* **GDG Cloud Silicon Valley** - [DevFest 2018](https://www.meetup.com/GDGValley/events/256818703/) - 1/13/2019
+
+* **GDG Berkeley** - [Website](https://www.meetup.com/GDGBerkeley/) - 1/13/2019
 
 * **GDG Central Florida / GDG Tampa Bay** - [DevFest Central Florida](http://gdgcentralflorida.org) - 1/19/2019
 
-* **GDG Cloud San Francisco** - 1/26/2019
+* **GDG Cloud San Francisco** - [Website](https://www.meetup.com/GDGCloudSF/events/255594913/) 1/26/2019
 
-* **GDG Phoenix / GDG Tucson** - [IoT Devfest](https://www.iotdevfest.com) - 1/26/2019
+* **GDG Phoenix** - [IoT Devfest](https://www.iotdevfest.com) - 1/26/2019
+
+* **GDG Tucson** - [Tucson IoT Devfest](https://www.meetup.com/Google-Developer-Group-Tucson/events/255501331/) - 1/26/2019
 
 * **GDG St. Louis** - [Website](https://www.meetup.com/GDGSTL/events/254042701/) - 1/26/2019
 
@@ -92,4 +96,16 @@
 
 * **GDG Dallas** - [Website](https://www.meetup.com/gdgdallas/events/253860386/) - 2/16/2019
 
-* **GDG Missoula** - 2/23/2019
+* **GDG Cloud Miami** - [DevFest Miami](https://www.meetup.com/GDG-Cloud-Miami/events/256721649/) - 2/16/2019
+
+* **GDG Missoula** - [Website](https://www.meetup.com/GDG-Missoula/) - 2/23/2019
+
+* **GDG Winnipeg** - [Website](https://www.meetup.com/GDG-Winnipeg/) - 2/23/2019
+
+* **GDG Windsor** - [Windsor DevFest](https://www.meetup.com/GDG-Windsor/events/256496425/) - 2/23/2019
+
+* **GDG UWM** - [Website](https://www.meetup.com/GDG-UWM/) - 2/23/2019
+
+* **GDG Portland-Maine** - [Website](https://www.meetup.com/GDG-Portland-Maine/) - 2/23/2019
+
+* **GDG Silicon Valley** - [Website](https://www.meetup.com/gdg-silicon-valley/) - 2/23/2019
