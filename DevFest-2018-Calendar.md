@@ -72,11 +72,11 @@
 
 ## **January 2019**
 
-* **GDG Cloud Silicon Valley** - [DevFest 2018](https://www.meetup.com/GDGValley/events/256818703/) - 1/13/2019
+* **GDG Cloud Silicon Valley** - [DevFest 2018](https://www.meetup.com/GDGValley/events/256818703/) - 1/12-13/2019
 
-* **GDG Berkeley** - [Website](https://www.meetup.com/GDGBerkeley/) - 1/13/2019
+* **GDG Berkeley / GDG Modesto** - [Website](https://www.meetup.com/GDGBerkeley/) - 1/13/2019
 
-* **GDG Central Florida / GDG Tampa Bay** - [DevFest Central Florida](http://gdgcentralflorida.org) - 1/19/2019
+* **GDG Central Florida / GDG Tampa Bay** - [DevFest Florida](http://gdgcentralflorida.org) - 1/19/2019
 
 * **GDG Cloud San Francisco** - [Website](https://www.meetup.com/GDGCloudSF/events/255594913/) 1/26/2019
 
@@ -91,6 +91,8 @@
 * **GDG Chicago** - [DevFest Chicago](windycity.devfest.io) - 2/1/2019
 
 * **GDG Twin Cities** - [DevFest Twin Cities](https://devfest.mn) - 2/2/2019
+
+* **GDG TAMU** - [Website](https://www.meetup.com/GDG-TAMU/) - 2/8/2019
 
 * **GDG Kansas City** - [DevFest Kansas City](https://devfestkc.com) - 2/9/2019
 
@@ -109,3 +111,5 @@
 * **GDG Portland-Maine** - [Website](https://www.meetup.com/GDG-Portland-Maine/) - 2/23/2019
 
 * **GDG Silicon Valley** - [Website](https://www.meetup.com/gdg-silicon-valley/) - 2/23/2019
+
+* **GDG Triangle** - [Website](https://www.meetup.com/Google-Developer-Group-Triangle/) - 2/28/2019
