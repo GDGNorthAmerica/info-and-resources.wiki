@@ -76,7 +76,7 @@
 
 * **GDG Berkeley / GDG Modesto** - [Website](https://www.meetup.com/GDGBerkeley/) - 1/13/2019
 
-* **GDG Central Florida / GDG Tampa Bay** - [DevFest Florida](http://gdgcentralflorida.org) - 1/19/2019
+* **GDG Central Florida / GDG Space Coast** - [DevFest Florida](https://devfestflorida.org) - 1/19/2019
 
 * **GDG Cloud San Francisco** - [Website](https://www.meetup.com/GDGCloudSF/events/255594913/) 1/26/2019
 
