@@ -1,3 +1,3 @@
-This wiki is deprecated. Please use [bit.ly/nacommunities](bit.ly/nacommunities) link for all information. 
+This wiki is deprecated. Please use [goo.gle/nacommunities](goo.gle/nacommunities) link for all information. 
 
 
